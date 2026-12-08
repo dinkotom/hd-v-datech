@@ -1,5 +1,5 @@
 ---
-title: "Všechny obce s 1 000–1 999 obyvateli"
+title: "Srovnání s obcemi stejné velikosti"
 description: "Hospodaření Horních Domaslavic vedle všech 805 obcí v Česku s 1 000–1 999 obyvateli: daňové příjmy, výdaje, investice, peníze na účtech a provozní výdaje podle agend v roce 2025."
 updated: "2026-12-08"
 ---

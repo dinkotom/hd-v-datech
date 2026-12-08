@@ -78,7 +78,6 @@ NAV = [
     ]),
     ('Srovnání s podobnými obcemi', [
         ('srovnani-podobne-obce', 'Souhrn a výběr obcí'),
-        ('podobne-velikost', 'Všechny obce 1 000–1 999 obyv.'),
         ('podobne-finance', 'Finance'),
         ('podobne-majetek-zakazky', 'Majetek, smlouvy, zakázky'),
         ('podobne-obyvatelstvo-vystavba', 'Obyvatelstvo a výstavba'),
@@ -88,6 +87,10 @@ NAV = [
         ('podobne-zastavba', 'Roztříštěnost zástavby'),
         ('podobne-dan-nemovitosti', 'Daň z nemovitostí'),
         ('podobne-vybavenost', 'Občanská vybavenost'),
+    ]),
+    # a group with a single page is shown as a plain link, not as an expandable list
+    ('Srovnání s obcemi stejné velikosti', [
+        ('podobne-velikost', 'Srovnání s obcemi stejné velikosti'),
     ]),
 ]
 
@@ -136,16 +139,22 @@ def nav_html(current):
         present = [(s, t) for s, t in items if os.path.exists(os.path.join(ROOT, 'obsah', s + '.md'))]
         if not present:
             continue
+        if len(items) == 1:
+            s = present[0][0]
+            cur = ' aria-current="page"' if s == current else ''
+            parts.append(f'<a class="nav-section" href="{s}.html"{cur}>{esc(group)}</a>')
+            continue
         is_open = current in [s for s, _ in present] or current == 'index'
         parts.append(f'<details{" open" if is_open else ""}><summary>{esc(group)}</summary><ul>')
         for s, t in present:
             cur = ' aria-current="page"' if s == current else ''
             parts.append(f'<li><a href="{s}.html"{cur}>{esc(t)}</a></li>')
         parts.append('</ul></details>')
+    parts.append('<div class="nav-util">')
     for s, t in [('zeptejte-se-ai', 'Zeptejte se AI'), ('data', 'Data ke stažení'), ('opravy', 'Opravy'), ('o-webu', 'O webu a metodika')]:
         cur = ' aria-current="page"' if s == current else ''
         parts.append(f'<a class="top-link" href="{s}.html"{cur}>{t}</a>')
-    parts.append('</nav>')
+    parts.append('</div></nav>')
     return '\n'.join(parts)
 
 
@@ -155,6 +164,12 @@ def body_attrs():
         if v:
             a += f' data-form-{k}="{esc(v)}"'
     return a
+
+
+def asset(path):
+    """Static file URL with a content hash, so browsers fetch the new file after every change."""
+    with open(os.path.join(ROOT, path), 'rb') as fh:
+        return f'{path}?v={hashlib.sha256(fh.read()).hexdigest()[:10]}'
 
 
 def page_url(slug):
@@ -196,7 +211,7 @@ def page(slug, title, body, description='', lede='', jsonld=None):
 <meta name="description" content="{desc}">
 {seo}<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="{asset('static/style.css')}">
 {alt_md}<script>{THEME_JS}</script>
 </head>
 <body{body_attrs()}>
@@ -218,8 +233,8 @@ Web je čistě informační: uvádí fakta z veřejných zdrojů a nepublikuje p
 Data z veřejných zdrojů (ČSÚ, Ministerstvo financí, ČÚZK, volby.cz a další), aktualizováno {UPDATED}. Obsah webu je pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>.
 Našli jste chybu? Použijte tlačítko „Nahlásit chybu“ na konci stránky. · <a href="opravy.html">Opravy</a> · <a href="o-webu.html">O webu a metodika</a>
 </div></footer>
-<script src="static/app.js"></script>
-<script src="static/report.js"></script>
+<script src="{asset('static/app.js')}"></script>
+<script src="{asset('static/report.js')}"></script>
 </body>
 </html>
 '''
@@ -416,6 +431,8 @@ Podrobnosti a výhrady ke srovnatelnosti jsou v <a href="srovnani-souhrn.html">s
 {cards("Srovnání se sousedy")}
 <h2>Srovnání s podobnými obcemi</h2>
 {cards("Srovnání s podobnými obcemi")}
+<h2>Srovnání s obcemi stejné velikosti</h2>
+{cards("Srovnání s obcemi stejné velikosti")}
 '''
     return page('index', SITE, body, lede='Veřejná data o obci na jednom místě: lidé, peníze, majetek, výstavba a srovnání se sousedními obcemi.',
                 description='Občanský přehled veřejných dat o obci Horní Domaslavice: obyvatelé, rozpočet a výdaje, majetek, výstavba, volby a srovnání se sousedními obcemi.',
@@ -605,7 +622,7 @@ def build_md_pages():
         body = md_to_html(text)
         body = re.sub(r'<!--\s*chart:([\w-]+)\s*-->', lambda m: charts.CHARTS[m.group(1)](), body)
         if 'id="usneseni-app"' in body:
-            body += '<script src="static/usneseni.js" defer></script>'
+            body += f'<script src="{asset("static/usneseni.js")}" defer></script>'
         if meta.get('updated'):
             d = meta['updated']
             LASTMOD[slug] = d

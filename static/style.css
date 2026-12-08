@@ -96,6 +96,10 @@ nav.side li a { display: block; padding: 3px 8px; color: var(--ink-2); text-deco
 nav.side li a:hover { background: var(--row-alt); color: var(--ink); }
 nav.side li a[aria-current="page"] { color: var(--accent-ink); font-weight: 600; }
 nav.side .top-link { display: block; padding: 4px 0; font-weight: 600; color: var(--ink); text-decoration: none; }
+nav.side .nav-section { display: block; padding: 4px 0; margin-bottom: 10px; font-weight: 600; color: var(--ink); text-decoration: none; }
+nav.side .nav-section:hover, nav.side .top-link:hover { color: var(--accent-ink); }
+nav.side .nav-section[aria-current="page"] { color: var(--accent-ink); }
+nav.side .nav-util { margin-top: 6px; padding-top: 8px; border-top: 1px solid var(--grid); }
 
 main { min-width: 0; }
 main h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 6px; }

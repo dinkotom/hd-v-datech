@@ -26,7 +26,7 @@ Podrobnosti, metodika a výhrady jsou na dílčích stránkách:
 - [Občanská vybavenost](https://hd-v-datech.cz/podobne-vybavenost.html)
 - [Volby a spolky](https://hd-v-datech.cz/podobne-volby-spolky.html)
 
-Vedle tří vybraných obcí porovnává stránka [Všechny obce s 1 000–1 999 obyvateli](https://hd-v-datech.cz/podobne-velikost.html) hospodaření HD se všemi 805 obcemi stejné velikostní skupiny.
+Vedle tří vybraných obcí porovnává stránka [Srovnání s obcemi stejné velikosti](https://hd-v-datech.cz/podobne-velikost.html) hospodaření HD se všemi 805 obcemi stejné velikostní skupiny.
 
 ## Jak byly obce vybrány
 

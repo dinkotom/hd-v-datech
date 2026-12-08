@@ -51,7 +51,6 @@ Autor: Tomáš Dinkov. Aktualizováno 8. 12. 2026. Chyby lze hlásit na https://
 ## Srovnání s podobnými obcemi
 
 - [Souhrn a výběr obcí](https://hd-v-datech.cz/srovnani-podobne-obce.md): Horní Domaslavice vedle tří obcí z jiných částí ČR, které se jim podobají velikostí, růstem a rozlohou: Písková Lhota (okres Mladá Boleslav), Rebešovice (Brno-venkov) a Závišice (Nový Jičín).
-- [Všechny obce 1 000–1 999 obyv.](https://hd-v-datech.cz/podobne-velikost.md): Hospodaření Horních Domaslavic vedle všech 805 obcí v Česku s 1 000–1 999 obyvateli: daňové příjmy, výdaje, investice, peníze na účtech a provozní výdaje podle agend v roce 2025.
 - [Finance](https://hd-v-datech.cz/podobne-finance.md): Příjmy, výdaje, investice a opravy, dotace, rezervy a peníze na účtech Horních Domaslavic, Pískové Lhoty, Rebešovic a Závišic v letech 2010–2025.
 - [Majetek, smlouvy, zakázky](https://hd-v-datech.cz/podobne-majetek-zakazky.md): Majetek a účetnictví, registr smluv a veřejné zakázky Horních Domaslavic ve srovnání s Pískovou Lhotou, Rebešovicemi a Závišicemi.
 - [Obyvatelstvo a výstavba](https://hd-v-datech.cz/podobne-obyvatelstvo-vystavba.md): Vývoj počtu obyvatel, věková struktura, sčítání 2021, výstavba a zbývající plochy pro bydlení v Horních Domaslavicích a ve třech podobných obcích z jiných částí Česka: Písková Lhota, Rebešovice a Závišice.
@@ -61,6 +60,10 @@ Autor: Tomáš Dinkov. Aktualizováno 8. 12. 2026. Chyby lze hlásit na https://
 - [Roztříštěnost zástavby](https://hd-v-datech.cz/podobne-zastavba.md): Jak souvislá je zástavba Horních Domaslavic ve srovnání s Pískovou Lhotou, Rebešovicemi a Závišicemi a co to znamená pro délku sítí.
 - [Daň z nemovitostí](https://hd-v-datech.cz/podobne-dan-nemovitosti.md): Jaké koeficienty daně z nemovitých věcí uplatňují Horní Domaslavice, Písková Lhota, Rebešovice a Závišice a kolik jim daň vynáší na obyvatele.
 - [Občanská vybavenost](https://hd-v-datech.cz/podobne-vybavenost.md): Jaké služby a zařízení mají Horní Domaslavice, Písková Lhota, Rebešovice a Závišice a jak podobné obce pořídily to, co HD chybí.
+
+## Srovnání s obcemi stejné velikosti
+
+- [Srovnání s obcemi stejné velikosti](https://hd-v-datech.cz/podobne-velikost.md): Hospodaření Horních Domaslavic vedle všech 805 obcí v Česku s 1 000–1 999 obyvateli: daňové příjmy, výdaje, investice, peníze na účtech a provozní výdaje podle agend v roce 2025.
 
 ## Data
 

@@ -6,7 +6,7 @@ updated: "2026-12-08"
 
 Stránka porovnává hospodaření Horních Domaslavic (HD) se všemi šesti sousedními obcemi: Pazderna, Dolní Domaslavice (DD), Lučina, Vojkovice, Nošovice a Dolní Tošanovice, v letech 2010–2025. Pro všech sedm obcí jsou spočítané stejné ukazatele jako na stránkách o HD ([výdaje](hd-vydaje.html), [příjmy](hd-prijmy.html), [stavy účtů](hd-ucty.html)). Data pocházejí z výkazů obcí zveřejněných v Monitoru státní pokladny Ministerstva financí a z počtů obyvatel ČSÚ. Text pouze porovnává čísla, neposuzuje rozhodování vedení jiných obcí.
 
-Srovnání se všemi 805 obcemi v Česku s 1 000–1 999 obyvateli (medián a rozpětí u daňových příjmů, výdajů, investic, peněz na účtech a provozních výdajů podle agend) je na stránce [Všechny obce s 1 000–1 999 obyvateli](podobne-velikost.html). Podobné srovnání pro každou obec v Česku nabízí web [rozpoctovaskladba.cz](https://rozpoctovaskladba.cz/obce/00536008) jiného autora.
+Srovnání se všemi 805 obcemi v Česku s 1 000–1 999 obyvateli (medián a rozpětí u daňových příjmů, výdajů, investic, peněz na účtech a provozních výdajů podle agend) je na stránce [Srovnání s obcemi stejné velikosti](podobne-velikost.html). Podobné srovnání pro každou obec v Česku nabízí web [rozpoctovaskladba.cz](https://rozpoctovaskladba.cz/obce/00536008) jiného autora.
 
 ## Obce
 

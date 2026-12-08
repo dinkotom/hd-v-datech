@@ -1,4 +1,4 @@
-# Všechny obce s 1 000–1 999 obyvateli
+# Srovnání s obcemi stejné velikosti
 
 Zdroj: https://hd-v-datech.cz/podobne-velikost.html (aktualizováno 2026-12-08)
 
