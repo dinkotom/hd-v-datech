@@ -223,6 +223,36 @@ def hbar(title, sub, rows, unit, dec=0, hl=None):
     return figure(title, sub, ''.join(out), table_view(['Položka', unit], [[l, num(v, dec)] for l, v in rows]))
 
 
+def range_strip(title, sub, rows, unit='Kč na obyvatele', hl_label='Horní Domaslavice'):
+    """rows: [(label, hd, p25, median, p75, pct_lower, n)]; each row has its own scale from zero."""
+    W, lw, rh, gap = 640, 200, 22, 12
+    pw = W - lw - 78
+    H = len(rows) * (rh + gap) + 4
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(title)}">']
+    rows = [(lab, *(math.floor(v + 0.5) for v in (hd, p25, med, p75)), pct, n)  # round half up, as in the page tables
+            for lab, hd, p25, med, p75, pct, n in rows]
+    for i, (lab, hd, p25, med, p75, pct, n) in enumerate(rows):
+        y = i * (rh + gap) + 2
+        cy = y + rh / 2
+        vmax = max(p75 * 1.25, hd * 1.08) or 1
+        px = lambda v: lw + pw * max(v, 0) / vmax
+        out.append(f'<text x="{lw - 10}" y="{cy + 4:.1f}" text-anchor="end">{esc(lab)}</text>')
+        out.append(f'<rect class="track" x="{lw}" y="{cy - 4:.1f}" width="{pw}" height="8" rx="4"/>')
+        out.append(f'<rect class="so" x="{px(p25):.1f}" y="{cy - 5:.1f}" width="{px(p75) - px(p25):.1f}" height="10" rx="3"/>')
+        out.append(f'<line class="med" x1="{px(med):.1f}" y1="{cy - 9:.1f}" x2="{px(med):.1f}" y2="{cy + 9:.1f}"/>')
+        out.append(f'<circle class="s1 dot" cx="{px(hd):.1f}" cy="{cy:.1f}" r="6"/>')
+        out.append(f'<text class="val" x="{lw + pw + 8}" y="{cy + 4:.1f}">{num(hd)}</text>')
+        tip = (f'{lab}: {hl_label} {num(hd)} {unit}; medián {num(med)}, polovina obcí {num(p25)}–{num(p75)}; '
+               f'nižší hodnotu má {num(pct, 0)} % z {num(n)} obcí')
+        out.append(f'<rect class="hit" x="0" y="{y - 4}" width="{W}" height="{rh + 8}" data-tip="{esc(tip)}"/>')
+    out.append('</svg>')
+    tv = table_view(['Ukazatel', f'{hl_label} ({unit})', '25 % obcí má méně než', 'medián', '75 % obcí má méně než',
+                     'obcí s nižší hodnotou', 'obcí ve srovnání'],
+                    [[l, num(h), num(a), num(m), num(b), f'{num(p, 0)} %', num(n)] for l, h, a, m, b, p, n in rows])
+    leg = legend([(hl_label, 's1', 'sq'), ('prostřední polovina obcí', 'so', 'sq'), ('medián', 'med', 'line')])
+    return figure(title, sub, ''.join(out), tv, leg)
+
+
 # ---------- data-bound charts ----------
 
 def _fin(obec_file):
@@ -483,7 +513,37 @@ def c_pod_obdobi():
                 [(n, v[(n, 'io')]) for n in PODOBNE], 'Kč na obyvatele a rok', hl='Horní Domaslavice')
 
 
+VEL_SHORT = {
+    'dane': 'Daňové příjmy', 'vydaje': 'Výdaje celkem', 'io': 'Investice a opravy', 'penize': 'Peníze na účtech',
+    'urad': 'Obecní úřad (čistý)', 'zastupitelstvo': 'Zastupitelstvo', 'skolstvi': 'Školství', 'odpady': 'Odpady: náklady',
+    'odpady_doplatek': 'Odpady: doplatek obce', 'silnice': 'Silnice a chodníky', 'osvetleni': 'Veřejné osvětlení',
+    'zelen': 'Veřejná zeleň', 'kultura': 'Kultura a akce obce', 'sport': 'Sport', 'hasici': 'Hasiči',
+    'socialni': 'Sociální služby', 'hrbitov': 'Hřbitov', 'budovy': 'Byty a nebytové prostory',
+}
+VEL_SRC = 'Zdroj: Monitor státní pokladny MF (FIN 2-12 M, rozvaha), číselník účetních jednotek MF; výpočet webu.'
+
+
+def _vel_rows(skupina):
+    return [(VEL_SHORT[r['ukazatel']], float(r['hd_kc_na_obyv']), float(r['p25']), float(r['median']), float(r['p75']),
+             float(r['podil_obci_s_nizsi_hodnotou_pct']), int(r['obci_ve_srovnani']))
+            for r in read_csv('obce_1000-1999_srovnani_2025.csv') if r['skupina'] == skupina]
+
+
+def c_vel_celkem():
+    return range_strip('Hospodaření HD mezi 805 obcemi s 1 000–1 999 obyvateli',
+                       'Kč na obyvatele; rok 2025, investice a opravy průměr 2023–2025, peníze na účtech k 31. 12. 2025. '
+                       'Každý řádek má vlastní měřítko od nuly. ' + VEL_SRC, _vel_rows('celkem'))
+
+
+def c_vel_agendy():
+    return range_strip('Provozní výdaje HD podle agend mezi obcemi s 1 000–1 999 obyvateli',
+                       'Kč na obyvatele v roce 2025; provozní výdaje = třída 5 včetně oprav, bez investic. '
+                       'U každé agendy jen obce, které na ni něco vydaly. Každý řádek má vlastní měřítko od nuly. ' + VEL_SRC,
+                       _vel_rows('agenda'))
+
+
 CHARTS = {
+    'vel-celkem': c_vel_celkem, 'vel-agendy': c_vel_agendy,
     'pod-obyv': c_pod_obyv, 'pod-dane': c_pod_dane, 'pod-dotace': c_pod_dotace, 'pod-plochy': c_pod_plochy, 'pod-io': c_pod_io, 'pod-penize': c_pod_penize, 'pod-obdobi': c_pod_obdobi,
     'hd-io-roky': c_hd_io_roky, 'hd-dotace-roky': c_hd_dotace_roky, 'hd-prijmy-roky': c_hd_prijmy_roky,
     'hd-ucty': c_hd_ucty, 'hd-vydaje-ucel': c_hd_vydaje_ucel, 'hd-obyvatele-pohyb': c_hd_obyvatele,

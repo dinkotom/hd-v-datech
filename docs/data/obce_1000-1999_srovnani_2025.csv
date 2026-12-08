@@ -1,0 +1,19 @@
+ukazatel,nazev,skupina,vypocet,hd_kc_na_obyv,obci_ve_srovnani,obci_ve_skupine,p25,median,p75,podil_obci_s_nizsi_hodnotou_pct
+dane,Daňové příjmy,celkem,"třída 1 bez položky 1122 (daň placená obcí sama sobě), rok 2025",19365.6,805,805,22060.0,23827.2,25775.4,0.9
+vydaje,Výdaje celkem,celkem,"třídy 5 a 6 bez § 6330 a bez protějšku položky 1122, rok 2025",13312.5,805,805,25937.5,32327.7,41803.8,0.2
+io,Investice a opravy,celkem,"třída 6 + položka 5171, průměr let 2023–2025",5724.5,805,805,9957.8,13920.2,18513.7,4.8
+penize,Peníze na účtech,celkem,"účty 231, 244 a 245 k 31. 12. 2025, děleno obyvateli k 1. 1. 2026",35613.1,803,805,12072.7,22782.1,35672.1,74.7
+urad,Obecní úřad (po odečtení příspěvku státu a poplatků),agenda,§ 6171 provozní výdaje minus příspěvek na výkon státní správy (4112) a správní poplatky (1361),2508.6,805,805,2036.1,2786.0,3798.4,41.7
+zastupitelstvo,Zastupitelstvo (odměny a jeho provoz),agenda,§ 6112 provozní výdaje,1662.8,805,805,1326.0,1568.9,1837.4,60.1
+skolstvi,Školství (bez dotací jen přeposlaných škole),agenda,§ 3111–3299 provozní výdaje bez položky 5336,879.8,804,805,1724.4,2491.4,3409.2,4.0
+odpady,Odpady: náklady obce,agenda,§ 3721–3729 provozní výdaje,1590.5,805,805,1451.6,1813.4,2227.9,34.9
+odpady_doplatek,Odpady: doplatek obce,agenda,"§ 3721–3729 provozní výdaje minus poplatek za odpady (1337, 1340, 1345) a příjmy v § 3721–3729 (např. odměna EKO-KOM)",508.4,805,805,353.1,692.4,1061.5,34.7
+silnice,Silnice a chodníky,agenda,§ 2212 a 2219 provozní výdaje,1683.1,803,805,285.9,670.5,1495.7,78.7
+osvetleni,Veřejné osvětlení,agenda,§ 3631 provozní výdaje,236.9,804,805,266.8,383.4,556.0,19.2
+zelen,Veřejná zeleň,agenda,§ 3745 provozní výdaje,571.4,793,805,327.7,962.2,1980.2,37.8
+kultura,Kultura a akce obce,agenda,§ 3311–3399 provozní výdaje,1088.3,805,805,572.1,934.9,1454.1,59.3
+sport,Sport a zájmová činnost,agenda,§ 3411–3429 provozní výdaje,32.1,801,805,294.2,484.9,862.9,1.0
+hasici,Hasiči,agenda,§ 5512 provozní výdaje,115.0,784,805,193.5,322.9,508.4,12.5
+socialni,Sociální služby a pomoc,agenda,§ 4311–4399 provozní výdaje,161.6,644,805,52.7,132.8,428.2,56.5
+hrbitov,Hřbitov,agenda,§ 3632 provozní výdaje,45.4,688,805,11.6,35.5,82.9,58.6
+budovy,Byty a nebytové prostory,agenda,§ 3612 a 3613 provozní výdaje,367.3,696,805,177.8,478.6,1233.4,43.0

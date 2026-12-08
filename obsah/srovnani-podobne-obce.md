@@ -1,7 +1,7 @@
 ---
 title: "Podobné obce v Česku: souhrn"
 description: "Horní Domaslavice vedle tří obcí z jiných částí ČR, které se jim podobají velikostí, růstem a rozlohou: Písková Lhota (okres Mladá Boleslav), Rebešovice (Brno-venkov) a Závišice (Nový Jičín)."
-updated: "2026-11-02"
+updated: "2026-12-08"
 ---
 
 Sousední obce jsou pro srovnání přirozené, ale každá je jiná: Pazderna je dva a půlkrát menší, Dolní Domaslavice a Lučina zřizují základní školu a Lučina má výdaje spojené s nádrží Žermanice. Tato stránka proto hledá obce, které se Horním Domaslavicím (HD) podobají v základních parametrech, a to v celé České republice mimo okolí HD.
@@ -25,6 +25,8 @@ Podrobnosti, metodika a výhrady jsou na dílčích stránkách:
 - [Daň z nemovitostí](podobne-dan-nemovitosti.html)
 - [Občanská vybavenost](podobne-vybavenost.html)
 - [Volby a spolky](podobne-volby-spolky.html)
+
+Vedle tří vybraných obcí porovnává stránka [Všechny obce s 1 000–1 999 obyvateli](podobne-velikost.html) hospodaření HD se všemi 805 obcemi stejné velikostní skupiny.
 
 ## Jak byly obce vybrány
 

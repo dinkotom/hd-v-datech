@@ -61,6 +61,7 @@
 </ul></details>
 <details><summary>Srovnání s podobnými obcemi</summary><ul>
 <li><a href="srovnani-podobne-obce.html">Souhrn a výběr obcí</a></li>
+<li><a href="podobne-velikost.html">Všechny obce 1 000–1 999 obyv.</a></li>
 <li><a href="podobne-finance.html">Finance</a></li>
 <li><a href="podobne-majetek-zakazky.html">Majetek, smlouvy, zakázky</a></li>
 <li><a href="podobne-obyvatelstvo-vystavba.html">Obyvatelstvo a výstavba</a></li>
@@ -515,6 +516,217 @@
 <tr>
 <td><code>investice_plus_opravy_kc</code></td>
 <td>Třída 6 + položka 5171 v daném paragrafu. Kč.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="obce_1000-1999_srovnani_2025csv">obce_1000-1999_srovnani_2025.csv</h2>
+<p>Kde leží HD mezi obcemi s 1 000–1 999 obyvateli: pro každý ukazatel hodnota HD, kvartily, medián a podíl obcí s nižší hodnotou.</p>
+<ul>
+<li>Odkaz: <a href="data/obce_1000-1999_srovnani_2025.csv">data/obce_1000-1999_srovnani_2025.csv</a></li>
+<li>Řádků: 18; jeden řádek = jeden ukazatel</li>
+<li>Zdroj: Výpočet z <code>obce_1000-1999_ukazatele_2025.csv</code>.</li>
+<li>Pozor: U agend (skupina <code>agenda</code>) se počítají jen obce, které na agendu v roce 2025 něco vydaly; u úřadu a doplatku za odpady obce s kladnými hrubými náklady.</li>
+<li>Pozor: Kvartily lineární interpolací (jako QUARTIL.INC v Excelu).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sloupec</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ukazatel</code></td>
+<td>Klíč ukazatele = název sloupce v <code>obce_1000-1999_ukazatele_2025.csv</code>.</td>
+</tr>
+<tr>
+<td><code>nazev</code></td>
+<td>Název ukazatele.</td>
+</tr>
+<tr>
+<td><code>skupina</code></td>
+<td><code>celkem</code> (celkové hospodaření) nebo <code>agenda</code> (provozní výdaje podle agend).</td>
+</tr>
+<tr>
+<td><code>vypocet</code></td>
+<td>Jak se ukazatel počítá.</td>
+</tr>
+<tr>
+<td><code>hd_kc_na_obyv</code></td>
+<td>Hodnota HD. Kč na obyvatele.</td>
+</tr>
+<tr>
+<td><code>obci_ve_srovnani</code></td>
+<td>Počet obcí, ze kterých se počítají kvartily.</td>
+</tr>
+<tr>
+<td><code>obci_ve_skupine</code></td>
+<td>Počet obcí ve skupině 1 000–1 999 obyvatel.</td>
+</tr>
+<tr>
+<td><code>p25</code></td>
+<td>Dolní kvartil: čtvrtina obcí má méně. Kč na obyvatele.</td>
+</tr>
+<tr>
+<td><code>median</code></td>
+<td>Medián: polovina obcí má méně. Kč na obyvatele.</td>
+</tr>
+<tr>
+<td><code>p75</code></td>
+<td>Horní kvartil: tři čtvrtiny obcí mají méně. Kč na obyvatele.</td>
+</tr>
+<tr>
+<td><code>podil_obci_s_nizsi_hodnotou_pct</code></td>
+<td>Podíl obcí ve srovnání, které mají nižší hodnotu než HD, %.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="obce_1000-1999_ukazatele_2025csv">obce_1000-1999_ukazatele_2025.csv</h2>
+<p>Hospodaření všech 805 obcí v Česku s 1 000–1 999 obyvateli (včetně HD) v roce 2025: daňové příjmy, výdaje, investice a opravy, peníze na účtech a provozní výdaje podle agend v Kč na obyvatele.</p>
+<ul>
+<li>Odkaz: <a href="data/obce_1000-1999_ukazatele_2025.csv">data/obce_1000-1999_ukazatele_2025.csv</a></li>
+<li>Řádků: 805; jeden řádek = jedna obec</li>
+<li>Zdroj: Monitor státní pokladny MF: výkaz FIN 2-12 M za prosinec 2023–2025 a rozvaha k 31. 12. 2025; číselník účetních jednotek MF (CIS_UCJED, IČO, kód obce a obyvatelé k 1. 1., staženo 8. 12. 2026). Výpočet skriptem tools/vsechny_obce/extract.py.</li>
+<li>Pozor: Provozní výdaje = třída 5 rozpočtové skladby (včetně oprav, bez investic) bez položky 5336.</li>
+<li>Pozor: Na obyvatele = děleno <code>obyv_prumer_2025</code> (průměr stavů k 1. 1. 2025 a 1. 1. 2026), u peněz na účtech stavem k 1. 1. 2026. Ostatní soubory webu dělí počtem obyvatel k 1. 7. podle ČSÚ, čísla se proto liší asi o 1 %.</li>
+<li>Pozor: Prázdná hodnota = obec nemá v datech MF příslušný výkaz (rozvahu nebo výkaz některého z let 2023–2024).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sloupec</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ico</code></td>
+<td>IČO obce.</td>
+</tr>
+<tr>
+<td><code>kod_obce</code></td>
+<td>Kód obce ČSÚ.</td>
+</tr>
+<tr>
+<td><code>obec</code></td>
+<td>Název obce.</td>
+</tr>
+<tr>
+<td><code>nuts_okres</code></td>
+<td>Kód okresu (NUTS/LAU 1).</td>
+</tr>
+<tr>
+<td><code>obyv_1_1_2025</code></td>
+<td>Obyvatelé k 1. 1. 2025 (číselník MF).</td>
+</tr>
+<tr>
+<td><code>obyv_1_1_2026</code></td>
+<td>Obyvatelé k 1. 1. 2026 (číselník MF).</td>
+</tr>
+<tr>
+<td><code>obyv_prumer_2025</code></td>
+<td>Průměr obou stavů; podle něj se obec zařazuje do skupiny 1 000–1 999 a dělí se jím toky roku 2025.</td>
+</tr>
+<tr>
+<td><code>dane</code></td>
+<td>Daňové příjmy 2025 (třída 1 bez položky 1122) na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>vydaje</code></td>
+<td>Výdaje celkem 2025 (třídy 5 a 6 bez § 6330 a bez protějšku položky 1122) na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>io</code></td>
+<td>Investice (třída 6) + opravy (položka 5171), průměr částek na obyvatele za roky 2023–2025. Kč.</td>
+</tr>
+<tr>
+<td><code>penize</code></td>
+<td>Peníze na účtech 231, 244 a 245 k 31. 12. 2025 děleno obyvateli k 1. 1. 2026. Kč.</td>
+</tr>
+<tr>
+<td><code>urad</code></td>
+<td>Obecní úřad: provozní výdaje § 6171 minus příspěvek na výkon státní správy (4112) a správní poplatky (1361), na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>zastupitelstvo</code></td>
+<td>Provozní výdaje § 6112 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>skolstvi</code></td>
+<td>Provozní výdaje § 3111–3299 bez položky 5336 (dotace jen přeposlané vlastní organizaci) na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>odpady</code></td>
+<td>Provozní výdaje § 3721–3729 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>odpady_doplatek</code></td>
+<td><code>odpady</code> minus poplatek za odpady (položky 1337, 1340, 1345) a příjmy (třídy 1–4) v § 3721–3729, na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>silnice</code></td>
+<td>Provozní výdaje § 2212 a 2219 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>osvetleni</code></td>
+<td>Provozní výdaje § 3631 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>zelen</code></td>
+<td>Provozní výdaje § 3745 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>kultura</code></td>
+<td>Provozní výdaje § 3311–3399 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>sport</code></td>
+<td>Provozní výdaje § 3411–3429 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>hasici</code></td>
+<td>Provozní výdaje § 5512 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>socialni</code></td>
+<td>Provozní výdaje § 4311–4399 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>hrbitov</code></td>
+<td>Provozní výdaje § 3632 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>budovy</code></td>
+<td>Provozní výdaje § 3612 a 3613 na obyvatele. Kč.</td>
+</tr>
+<tr>
+<td><code>uvery_kc</code></td>
+<td>Úvěry (účty 281 a 451) k 31. 12. 2025. Kč, ne na obyvatele.</td>
+</tr>
+<tr>
+<td><code>urad_hruby_kc</code></td>
+<td>Provozní výdaje § 6171 bez položky 5336. Kč.</td>
+</tr>
+<tr>
+<td><code>prispevek_statu_kc</code></td>
+<td>Příspěvek na výkon státní správy (položka 4112). Kč.</td>
+</tr>
+<tr>
+<td><code>spravni_poplatky_kc</code></td>
+<td>Správní poplatky (položka 1361). Kč.</td>
+</tr>
+<tr>
+<td><code>odpady_kc</code></td>
+<td>Provozní výdaje § 3721–3729. Kč.</td>
+</tr>
+<tr>
+<td><code>odpady_poplatek_kc</code></td>
+<td>Poplatek za odpady (položky 1337, 1340, 1345). Kč.</td>
+</tr>
+<tr>
+<td><code>odpady_prijmy_kc</code></td>
+<td>Příjmy (třídy 1–4) v § 3721–3729, např. odměna EKO-KOM za třídění. Kč.</td>
 </tr>
 </tbody>
 </table>
@@ -3225,7 +3437,7 @@
 <footer class="site-footer"><div class="inner">
 Neoficiální občanský web. Nejde o stránky obce Horní Domaslavice; oficiální web obce je <a href="https://www.hornidomaslavice.cz/">hornidomaslavice.cz</a>.
 Web je čistě informační: uvádí fakta z veřejných zdrojů a nepublikuje politická stanoviska (<a href="o-webu.html#nestrannost">závazek nestrannosti</a>).
-Data z veřejných zdrojů (ČSÚ, Ministerstvo financí, ČÚZK, volby.cz a další), aktualizováno 6. 11. 2026. Obsah webu je pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>.
+Data z veřejných zdrojů (ČSÚ, Ministerstvo financí, ČÚZK, volby.cz a další), aktualizováno 8. 12. 2026. Obsah webu je pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>.
 Našli jste chybu? Použijte tlačítko „Nahlásit chybu“ na konci stránky. · <a href="opravy.html">Opravy</a> · <a href="o-webu.html">O webu a metodika</a>
 </div></footer>
 <script src="static/app.js"></script>

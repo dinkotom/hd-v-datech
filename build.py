@@ -21,7 +21,7 @@ import slovnik  # noqa: E402
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'docs')
 SITE = 'Horní Domaslavice v datech'
-UPDATED = '6. 11. 2026'
+UPDATED = '8. 12. 2026'
 REPO_URL = 'https://github.com/dinkotom/hd-v-datech'
 DOMAIN = 'hd-v-datech.cz'
 SITE_URL = f'https://{DOMAIN}/'
@@ -78,6 +78,7 @@ NAV = [
     ]),
     ('Srovnání s podobnými obcemi', [
         ('srovnani-podobne-obce', 'Souhrn a výběr obcí'),
+        ('podobne-velikost', 'Všechny obce 1 000–1 999 obyv.'),
         ('podobne-finance', 'Finance'),
         ('podobne-majetek-zakazky', 'Majetek, smlouvy, zakázky'),
         ('podobne-obyvatelstvo-vystavba', 'Obyvatelstvo a výstavba'),
@@ -460,6 +461,8 @@ DATA_DESC = {
     'podobne_obce_ukazatele_rozvaha_vzz.csv': 'Rozvaha a výkaz zisku a ztráty HD a podobných obcí, 2010–2025.',
     'podobne_obce_vydaje_kategorie_2010-2025.csv': 'Výdaje HD, Pískové Lhoty, Rebešovic a Závišic podle účelu a druhu, 2010–2025.',
     'podobne_obce_obyvatele_2000-2025.csv': 'Počet obyvatel HD, Pískové Lhoty, Rebešovic a Závišic 2000–2025.',
+    'obce_1000-1999_ukazatele_2025.csv': 'Všech 805 obcí s 1 000–1 999 obyvateli: daňové příjmy, výdaje, investice, peníze na účtech a provozní výdaje podle agend na obyvatele (2025, Monitor MF).',
+    'obce_1000-1999_srovnani_2025.csv': 'Kde leží HD mezi obcemi s 1 000–1 999 obyvateli: medián, kvartily a pořadí pro každý ukazatel.',
 }
 
 
@@ -491,6 +494,39 @@ Co znamená který sloupec, popisuje <a href="slovnik-dat.html">slovník dat</a>
     return page('data', 'Data ke stažení', body, lede='Všechna čísla na webu lze ověřit ve zdrojových datech.',
                 description='Data o obci Horní Domaslavice ke stažení v CSV: finance, obyvatelstvo, výstavba, volby, usnesení a srovnání se sousedními obcemi.',
                 jsonld=dataset)
+
+
+SOURCES = [  # (zdroj, poskytovatel, k čemu slouží, stav dat)
+    ('Výkaz FIN 2-12 M (plnění rozpočtu)', 'Ministerstvo financí, Monitor státní pokladny',
+     'Příjmy, výdaje, investice a opravy, dotace, rozpočet 2026, srovnání obcí', 'roky 2010–2025 k 31. 12.; rok 2026 k 30. 9. 2026'),
+    ('Rozvaha, výkaz zisku a ztráty, příloha účetní závěrky', 'Ministerstvo financí, Monitor státní pokladny',
+     'Peníze na účtech, úvěry, majetek, odpisy', 'k 31. 12. 2025; čtvrtletní stavy účtů do 30. 9. 2026'),
+    ('Číselník účetních jednotek', 'Ministerstvo financí, Monitor státní pokladny',
+     'Seznam obcí, IČO a obyvatelé k 1. 1. pro srovnání se všemi obcemi s 1 000–1 999 obyvateli', 'staženo 8. 12. 2026'),
+    ('Obyvatelstvo (OBY01B01 a další sady)', 'Český statistický úřad',
+     'Počet obyvatel, věk, narození, úmrtí, stěhování, bytová výstavba', 'do 31. 12. 2025 (staženo 30. 10. 2026)'),
+    ('RÚIAN', 'ČÚZK', 'Budovy, byty, přípojky, zástavba, mapa obce', 'stav k 30. 9. 2026'),
+    ('Úhrnné hodnoty druhů pozemků', 'ČÚZK', 'Rozloha a druhy pozemků', 'k 1. 1. 2026, pro srovnání 2004 a 2014'),
+    ('Výsledky voleb', 'Český statistický úřad, volby.cz',
+     'Komunální volby 1994–2026, sněmovní 2013–2025, prezidentské 2023', 'komunální volby 2026: data z 11. 10. 2026'),
+    ('ARES', 'Ministerstvo financí', 'Spolky a další subjekty v obcích', '30. 10.–6. 11. 2026'),
+    ('Registr smluv, profil zadavatele, NEN, Hlídač státu', 'DIA, MMR, Hlídač státu',
+     'Smlouvy, veřejné zakázky, dotace', 'staženo 30. 10. 2026'),
+    ('Rejstřík škol a školských zařízení', 'MŠMT', 'Školy, školky a jejich kapacity', '1. 11. 2026 (Nošovice a Dolní Tošanovice 6. 11. 2026)'),
+    ('Registr poskytovatelů zdravotních služeb, registr sociálních služeb', 'ÚZIS, MPSV',
+     'Lékaři a sociální služby', '1. 11. 2026 (Nošovice a Dolní Tošanovice 6. 11. 2026)'),
+    ('Uchazeči o zaměstnání', 'MPSV', 'Nezaměstnanost', 'do září 2026'),
+    ('Mapa exekucí', 'Exekutorská komora ČR', 'Lidé v exekuci', 'stav k 1. 10. 2026'),
+    ('Mapa kriminality', 'Policie ČR', 'Trestné činy a přestupky', '2013–2026 (aktualizace z 26. 9. 2026)'),
+    ('Kvalita ovzduší', 'ČHMÚ', 'Prach a benzo(a)pyren v síti 1 × 1 km', 'pětiletý průměr 2020–2024'),
+    ('Dokumenty obce', 'Obec Horní Domaslavice',
+     'Usnesení zastupitelstva, rozpočty a rozpočtová opatření, závěrečné účty, zpravodaj Informátor', 'usnesení k 31. 10. 2026'),
+]
+
+
+def sources_table():
+    rows = ''.join(f'<tr><td>{esc(z)}<br><small>{esc(p)}</small></td><td>{esc(k)}</td><td>{esc(s)}</td></tr>' for z, p, k, s in SOURCES)
+    return f'<table><thead><tr><th>Zdroj</th><th>K čemu slouží</th><th>Stav dat</th></tr></thead><tbody>{rows}</tbody></table>'
 
 
 def build_about():
@@ -530,6 +566,16 @@ Výdaje bez převodů mezi vlastními účty (§ 6330), příjmy bez převodů z
 <li><b>Částky</b> nejsou očištěné o inflaci. Roční data končí rokem 2025; za rok 2026 je jen průběžný stav k 30. 9. (stránka Rozpočet 2026).</li>
 <li><b>Srovnávané obce</b> nejsou zcela srovnatelné (např. Dolní Domaslavice a Lučina zřizují základní školu,
 Lučina má výdaje spojené s nádrží Žermanice). Výhrady jsou uvedeny u jednotlivých stránek.</li>
+</ul>
+<h2 id="zdroje">Zdroje a stav dat</h2>
+<p>Z čeho web vychází a k jakému dni jsou data. U každé stránky je navíc uvedeno, kdy byla naposledy aktualizována, a v části „Metodika a zdroje“ přesné soubory a výpočty.</p>
+{sources_table()}
+<h2 id="souvisejici">Související weby</h2>
+<ul>
+<li><a href="https://rozpoctovaskladba.cz/obce/00536008">Rozpočtová skladba: Horní Domaslavice</a> – celostátní přehled hospodaření všech obcí z dat Ministerstva financí
+se srovnáním s obcemi stejné velikosti. Provozuje ho jiný autor, metodika se v detailech liší (například jiný počet obyvatel nebo odečítání příjmů u odpadů),
+proto čísla nemusí přesně odpovídat tomuto webu. Na stejném webu je i srozumitelný výklad paragrafů a položek rozpočtové skladby.</li>
+<li><a href="https://monitor.statnipokladna.gov.cz/ucetni-jednotka/00536008">Monitor státní pokladny: Horní Domaslavice</a> – původní výkazy obce od Ministerstva financí.</li>
 </ul>
 <h2>Hlášení chyb a osobní údaje</h2>
 {REPORT_PRIVACY}

@@ -462,6 +462,78 @@ DATASETS = {
 }
 
 
+_VEL_ZDROJ = ('Monitor státní pokladny MF: výkaz FIN 2-12 M za prosinec 2023–2025 a rozvaha k 31. 12. 2025; '
+              'číselník účetních jednotek MF (CIS_UCJED, IČO, kód obce a obyvatelé k 1. 1., staženo 8. 12. 2026). '
+              'Výpočet skriptem tools/vsechny_obce/extract.py.')
+_VEL_POPIS_UKAZATELU = {
+    'dane': 'Daňové příjmy 2025 (třída 1 bez položky 1122) na obyvatele. Kč.',
+    'vydaje': 'Výdaje celkem 2025 (třídy 5 a 6 bez § 6330 a bez protějšku položky 1122) na obyvatele. Kč.',
+    'io': 'Investice (třída 6) + opravy (položka 5171), průměr částek na obyvatele za roky 2023–2025. Kč.',
+    'penize': 'Peníze na účtech 231, 244 a 245 k 31. 12. 2025 děleno obyvateli k 1. 1. 2026. Kč.',
+    'urad': 'Obecní úřad: provozní výdaje § 6171 minus příspěvek na výkon státní správy (4112) a správní poplatky (1361), na obyvatele. Kč.',
+    'zastupitelstvo': 'Provozní výdaje § 6112 na obyvatele. Kč.',
+    'skolstvi': 'Provozní výdaje § 3111–3299 bez položky 5336 (dotace jen přeposlané vlastní organizaci) na obyvatele. Kč.',
+    'odpady': 'Provozní výdaje § 3721–3729 na obyvatele. Kč.',
+    'odpady_doplatek': '`odpady` minus poplatek za odpady (položky 1337, 1340, 1345) a příjmy (třídy 1–4) v § 3721–3729, na obyvatele. Kč.',
+    'silnice': 'Provozní výdaje § 2212 a 2219 na obyvatele. Kč.',
+    'osvetleni': 'Provozní výdaje § 3631 na obyvatele. Kč.',
+    'zelen': 'Provozní výdaje § 3745 na obyvatele. Kč.',
+    'kultura': 'Provozní výdaje § 3311–3399 na obyvatele. Kč.',
+    'sport': 'Provozní výdaje § 3411–3429 na obyvatele. Kč.',
+    'hasici': 'Provozní výdaje § 5512 na obyvatele. Kč.',
+    'socialni': 'Provozní výdaje § 4311–4399 na obyvatele. Kč.',
+    'hrbitov': 'Provozní výdaje § 3632 na obyvatele. Kč.',
+    'budovy': 'Provozní výdaje § 3612 a 3613 na obyvatele. Kč.',
+}
+DATASETS['obce_1000-1999_ukazatele_2025.csv'] = {
+    'popis': 'Hospodaření všech 805 obcí v Česku s 1 000–1 999 obyvateli (včetně HD) v roce 2025: daňové příjmy, výdaje, '
+             'investice a opravy, peníze na účtech a provozní výdaje podle agend v Kč na obyvatele.',
+    'radek': 'jedna obec',
+    'zdroj': _VEL_ZDROJ,
+    'pozor': ['Provozní výdaje = třída 5 rozpočtové skladby (včetně oprav, bez investic) bez položky 5336.',
+              'Na obyvatele = děleno `obyv_prumer_2025` (průměr stavů k 1. 1. 2025 a 1. 1. 2026), u peněz na účtech stavem k 1. 1. 2026. '
+              'Ostatní soubory webu dělí počtem obyvatel k 1. 7. podle ČSÚ, čísla se proto liší asi o 1 %.',
+              'Prázdná hodnota = obec nemá v datech MF příslušný výkaz (rozvahu nebo výkaz některého z let 2023–2024).'],
+    'sloupce': {
+        'ico': 'IČO obce.',
+        'kod_obce': 'Kód obce ČSÚ.',
+        'obec': 'Název obce.',
+        'nuts_okres': 'Kód okresu (NUTS/LAU 1).',
+        'obyv_1_1_2025': 'Obyvatelé k 1. 1. 2025 (číselník MF).',
+        'obyv_1_1_2026': 'Obyvatelé k 1. 1. 2026 (číselník MF).',
+        'obyv_prumer_2025': 'Průměr obou stavů; podle něj se obec zařazuje do skupiny 1 000–1 999 a dělí se jím toky roku 2025.',
+        **_VEL_POPIS_UKAZATELU,
+        'uvery_kc': 'Úvěry (účty 281 a 451) k 31. 12. 2025. Kč, ne na obyvatele.',
+        'urad_hruby_kc': 'Provozní výdaje § 6171 bez položky 5336. Kč.',
+        'prispevek_statu_kc': 'Příspěvek na výkon státní správy (položka 4112). Kč.',
+        'spravni_poplatky_kc': 'Správní poplatky (položka 1361). Kč.',
+        'odpady_kc': 'Provozní výdaje § 3721–3729. Kč.',
+        'odpady_poplatek_kc': 'Poplatek za odpady (položky 1337, 1340, 1345). Kč.',
+        'odpady_prijmy_kc': 'Příjmy (třídy 1–4) v § 3721–3729, např. odměna EKO-KOM za třídění. Kč.',
+    },
+}
+DATASETS['obce_1000-1999_srovnani_2025.csv'] = {
+    'popis': 'Kde leží HD mezi obcemi s 1 000–1 999 obyvateli: pro každý ukazatel hodnota HD, kvartily, medián a podíl obcí s nižší hodnotou.',
+    'radek': 'jeden ukazatel',
+    'zdroj': 'Výpočet z `obce_1000-1999_ukazatele_2025.csv`.',
+    'pozor': ['U agend (skupina `agenda`) se počítají jen obce, které na agendu v roce 2025 něco vydaly; u úřadu a doplatku za odpady obce s kladnými hrubými náklady.',
+              'Kvartily lineární interpolací (jako QUARTIL.INC v Excelu).'],
+    'sloupce': {
+        'ukazatel': 'Klíč ukazatele = název sloupce v `obce_1000-1999_ukazatele_2025.csv`.',
+        'nazev': 'Název ukazatele.',
+        'skupina': '`celkem` (celkové hospodaření) nebo `agenda` (provozní výdaje podle agend).',
+        'vypocet': 'Jak se ukazatel počítá.',
+        'hd_kc_na_obyv': 'Hodnota HD. Kč na obyvatele.',
+        'obci_ve_srovnani': 'Počet obcí, ze kterých se počítají kvartily.',
+        'obci_ve_skupine': 'Počet obcí ve skupině 1 000–1 999 obyvatel.',
+        'p25': 'Dolní kvartil: čtvrtina obcí má méně. Kč na obyvatele.',
+        'median': 'Medián: polovina obcí má méně. Kč na obyvatele.',
+        'p75': 'Horní kvartil: tři čtvrtiny obcí mají méně. Kč na obyvatele.',
+        'podil_obci_s_nizsi_hodnotou_pct': 'Podíl obcí ve srovnání, které mají nižší hodnotu než HD, %.',
+    },
+}
+
+
 from slovnik_volby import VOLBY_SPOLKY_DATASETS  # noqa: E402
 DATASETS.update(VOLBY_SPOLKY_DATASETS)
 from slovnik_socialni import SOCIALNI_DATASETS  # noqa: E402

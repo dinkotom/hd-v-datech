@@ -1,10 +1,12 @@
 # Finance (podobné obce)
 
-Zdroj: https://hd-v-datech.cz/podobne-finance.html (aktualizováno 2026-11-02)
+Zdroj: https://hd-v-datech.cz/podobne-finance.html (aktualizováno 2026-12-08)
 
 > Příjmy, výdaje, investice a opravy, dotace, rezervy a peníze na účtech Horních Domaslavic, Pískové Lhoty, Rebešovic a Závišic v letech 2010–2025.
 
 Stránka porovnává hospodaření Horních Domaslavic (HD) se třemi obcemi z jiných částí ČR, které se jim podobají velikostí, růstem a rozlohou: Pískovou Lhotou, Rebešovicemi a Závišicemi (jak byly vybrány, popisuje [souhrn](https://hd-v-datech.cz/srovnani-podobne-obce.html)). Ukazatele jsou spočítané stejně jako na stránce [Finance](https://hd-v-datech.cz/srovnani-finance.html) u sousedních obcí. Data pocházejí z výkazů obcí v Monitoru státní pokladny Ministerstva financí a z počtů obyvatel ČSÚ. Text pouze porovnává čísla, neposuzuje rozhodování vedení jiných obcí.
+
+Kde leží HD mezi všemi 805 obcemi s 1 000–1 999 obyvateli, ukazuje stránka [Všechny obce s 1 000–1 999 obyvateli](https://hd-v-datech.cz/podobne-velikost.html).
 
 ## Obce
 

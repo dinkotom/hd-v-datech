@@ -1,6 +1,6 @@
 # Podobné obce v Česku: souhrn
 
-Zdroj: https://hd-v-datech.cz/srovnani-podobne-obce.html (aktualizováno 2026-11-02)
+Zdroj: https://hd-v-datech.cz/srovnani-podobne-obce.html (aktualizováno 2026-12-08)
 
 > Horní Domaslavice vedle tří obcí z jiných částí ČR, které se jim podobají velikostí, růstem a rozlohou: Písková Lhota (okres Mladá Boleslav), Rebešovice (Brno-venkov) a Závišice (Nový Jičín).
 
@@ -25,6 +25,8 @@ Podrobnosti, metodika a výhrady jsou na dílčích stránkách:
 - [Daň z nemovitostí](https://hd-v-datech.cz/podobne-dan-nemovitosti.html)
 - [Občanská vybavenost](https://hd-v-datech.cz/podobne-vybavenost.html)
 - [Volby a spolky](https://hd-v-datech.cz/podobne-volby-spolky.html)
+
+Vedle tří vybraných obcí porovnává stránka [Všechny obce s 1 000–1 999 obyvateli](https://hd-v-datech.cz/podobne-velikost.html) hospodaření HD se všemi 805 obcemi stejné velikostní skupiny.
 
 ## Jak byly obce vybrány
 

@@ -1,12 +1,14 @@
 ---
 title: "Výdaje obce"
 description: "Za co obec Horní Domaslavice v letech 2010–2025 utrácela: výdaje podle účelu a druhu, investice, opravy a rozpočtová rezerva."
-updated: "2026-11-02"
+updated: "2026-12-08"
 ---
 
 Tato stránka ukazuje, kolik a na co obec Horní Domaslavice vydávala v letech 2010–2025. Data pocházejí z otevřených dat Ministerstva financí (Monitor státní pokladny, výkaz FIN 2-12 M k 31. 12. každého roku) a byla porovnána se závěrečnými účty obce; součty výdajů i příjmů sedí. Oddíly 1–5 pokrývají roky 2014–2025, dlouhá řada od roku 2010 po volebních obdobích je v oddílu 6. Částky jsou v milionech Kč, sloupec „skutečnost“ (co obec opravdu zaplatila).
 
 Ověřit si data můžete sami na https://monitor.statnipokladna.gov.cz (vyhledat „Horní Domaslavice“, IČO 00536008).
+
+Jak výdaje HD vycházejí vedle všech 805 obcí v Česku s 1 000–1 999 obyvateli, ukazuje stránka [Všechny obce s 1 000–1 999 obyvateli](podobne-velikost.html). Přehled hospodaření HD z týchž dat MF zpracovává i web [rozpoctovaskladba.cz](https://rozpoctovaskladba.cz/obce/00536008) jiného autora; metodika se v detailech liší, proto čísla nemusí přesně odpovídat.
 
 ## 1. Výdaje podle účelu
 
@@ -32,6 +34,8 @@ Ověřit si data můžete sami na https://monitor.statnipokladna.gov.cz (vyhleda
 
 Roky 2014–2017 celkem: 6,22 · 9,01 · 5,93 · 9,50.
 
+Řádek Školství zahrnuje i investice do mateřské školy a dotace, které obec jen přeposlala mateřské škole (položka 5336): 0,12 mil. (2018), 0,03 (2019), 0,43 (2020), 0,27 (2021), 0,05 (2022), 0,46 (2023), 0,02 (2024) a 0,36 mil. (2025).
+
 Graf nad tabulkou používá stejné členění jako srovnání se sousedními obcemi, proto se skupiny mírně liší. Například pojištění obce (§ 6320, 0,34 mil. za 2022–2025) je v tabulce ve správě obce (19,13 mil.), v grafu v „ostatních“ (správa obce 18,8 mil.). Veřejné osvětlení, budovy, hřbitov a územní plán graf slučuje do jedné skupiny. Celkový součet je v obou případech stejný (62,07 mil.).
 
 ## 2. Výdaje podle druhu
@@ -50,7 +54,7 @@ Graf nad tabulkou používá stejné členění jako srovnání se sousedními o
 
 ## 3. Rozpočet vs. skutečnost: „rezerva“ v paragrafu 3639
 
-Obec od roku 2017 každý rok zapojuje celý zůstatek z minulých let do rozpočtu a odkládá ho na řádek **3639/5169** („komunální služby, nákup ostatních služeb“). Ten funguje jako rezerva a z peněz na něm se prakticky nic neutratilo (jedinou výjimkou je rok 2024 s 38 tis. Kč).
+Obec od roku 2017 každý rok zapojuje celý zůstatek z minulých let do rozpočtu a odkládá ho na řádek **3639/5169** („komunální služby, nákup ostatních služeb“; co paragraf [3639](https://rozpoctovaskladba.cz/paragraf/3639) a položka [5169](https://rozpoctovaskladba.cz/polozka/5169) obvykle obsahují, vysvětluje rozpoctovaskladba.cz). Ten funguje jako rezerva a z peněz na něm se prakticky nic neutratilo (jedinou výjimkou je rok 2024 s 38 tis. Kč).
 
 | Rok | Upravený rozpočet | z toho rezerva 3639 | Skutečnost | Čerpání celkem | **Čerpání bez rezervy** |
 |---|---:|---:|---:|---:|---:|
@@ -69,7 +73,7 @@ Obec od roku 2017 každý rok zapojuje celý zůstatek z minulých let do rozpo�
 4. **Dary a dotace se zdvojnásobily** (4,2 → 8,1 mil.). Patří sem dotace spolkům, příspěvek MŠ na provoz (0,42 mil. v roce 2018 → 0,90 mil. v roce 2025), platby jiným obcím za žáky (6171/5321: 0,05 → 0,24 mil.), dar 0,5 mil. obcím zasaženým povodněmi v roce 2024 a dary občanům.
 5. **Věcné dary (položka 5194) vrcholily v letech 2021–2022:** 2021 dohromady 0,32 mil. (správa obce 139 tis. + kultura 184 tis.), 2022 0,37 mil. (167 + 201 tis.), potom klesly na zhruba 0,1 mil. ročně. Položka zahrnuje například dárky jubilantům a dárky při akcích obce; co konkrétně se v jednotlivých letech nakupovalo, výkaz neuvádí.
 6. **Akce obce rostou.** V paragrafu 3399 (ostatní kultura: akce, Guláš fest, jubilanti) vzrostly služby z 0,1 mil. (2018) na 0,46 mil. (2025). Celý paragraf stoupl z 0,28 na 1,04–1,12 mil. ročně.
-7. **Odpady plynule zdražují** (0,88 → 1,74 mil. ročně za 2018–2025, tedy dvojnásobek). Podle obecního zpravodaje Informátor 1/2025 je doplatek obce zhruba 0,43–0,74 mil. ročně i po zvýšení poplatku na 750 Kč.
+7. **Odpady plynule zdražují** (0,88 → 1,74 mil. ročně za 2018–2025, tedy dvojnásobek). Podle obecního zpravodaje Informátor 1/2025 je doplatek obce zhruba 0,43–0,74 mil. ročně i po zvýšení poplatku na 750 Kč. Podle výkazů MF doplácela obec po odečtení poplatku a příjmů za tříděný odpad (například od EKO-KOM) 0,19–0,69 mil. Kč ročně, v roce 2025 0,55 mil. Kč, tedy 508 Kč na obyvatele (medián obcí stejné velikosti je 692 Kč; rozpis po letech na stránce [Všechny obce s 1 000–1 999 obyvateli](podobne-velikost.html)).
 8. **Mimořádná jednorázová položka:** zeleň 2022 (2,54 mil.) jsou kompostéry pro občany, 1,57 mil. na drobný majetek (3799/5137) a 0,35 mil. na dary fyzickým osobám (3799/5492). Projekt byl dotovaný, viz [dotace](hd-dotace.html).
 
 ## 5. Investice a opravy dohromady vs. příjmy
