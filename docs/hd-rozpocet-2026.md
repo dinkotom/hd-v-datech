@@ -210,7 +210,7 @@ Silnice (§ 2212, 3,50 mil.) a ostatní pozemní komunikace (§ 2219, 2,00 mil.)
 
 ### Mateřská škola
 
-Návrh rozpočtu MŠ na rok 2027 má náklady i výnosy 7,67 mil. Kč (předpoklad za rok 2026: 6,85 mil.). Z toho 4,10 mil. jsou platy pedagogů ze státního rozpočtu, 0,90 mil. příspěvek obce na provoz (stejně jako v roce 2026) a 1,56 mil. příspěvek obce na nepedagogické pracovníky. Výhled MŠ na roky 2028–2029 počítá s příspěvkem zřizovatele 2,45 mil. Kč ročně. V tabulce návrhu nesedí některé mezisoučty: řádek „Celkem služby“ je ve všech třech sloupcích jiný než součet položek (například pro rok 2027 uvedeno 0,304 mil., součet položek 0,335 mil.) a ve sloupci schváleného rozpočtu 2026 jsou „Náklady celkem“ 5,882 mil., ačkoli položky dávají 7,080 mil. Kč. Celkové součty návrhu na rok 2027 sedí.
+Návrh rozpočtu MŠ na rok 2027 má náklady i výnosy 7,67 mil. Kč (předpoklad za rok 2026: 6,85 mil.). Z toho 4,10 mil. jsou platy pedagogů ze státního rozpočtu, 0,90 mil. příspěvek obce na provoz (stejně jako v roce 2026) a 1,56 mil. příspěvek obce na nepedagogické pracovníky. Výhled MŠ na roky 2028–2029 počítá s příspěvkem zřizovatele 2,45 mil. Kč ročně. Ve sloupci schváleného rozpočtu 2026 jsou „Náklady celkem“ 5,882 mil. Kč, ačkoli položky dávají 7,080 mil. Kč (rozdíl odpovídá nepedagogickým pracovníkům, 1,198 mil.). Součty návrhu na rok 2027 i předpokladu za rok 2026 sedí.
 
 ### Připomínky občanů
 
