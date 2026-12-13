@@ -21,7 +21,7 @@ import slovnik  # noqa: E402
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'docs')
 SITE = 'Horní Domaslavice v datech'
-UPDATED = '8. 12. 2026'
+UPDATED = '13. 12. 2026'
 REPO_URL = 'https://github.com/dinkotom/hd-v-datech'
 DOMAIN = 'hd-v-datech.cz'
 SITE_URL = f'https://{DOMAIN}/'
@@ -50,7 +50,7 @@ NAV = [
     ('Obec v číslech', [
         ('hd-obyvatelstvo', 'Obyvatelstvo'),
         ('hd-prijmy', 'Příjmy ze sdílených daní'),
-        ('hd-rozpocet-2026', 'Rozpočet 2026'),
+        ('hd-rozpocet-2026', 'Rozpočet 2026 a návrh 2027'),
         ('hd-vydaje', 'Výdaje, investice a opravy'),
         ('hd-ucty', 'Peníze na účtech'),
         ('hd-majetek', 'Majetek a účetnictví'),
@@ -461,6 +461,9 @@ DATA_DESC = {
     'rozpocet_2026_rozpoctova_opatreni.csv': 'Rozpočtová opatření 2026.',
     'rozpocet_2026_stav_uctu.csv': 'Peníze na účtech obce po čtvrtletích 2023–2026.',
     'rozpocet_2026_strednedoby_vyhled.csv': 'Střednědobý výhled rozpočtu 2025–2028.',
+    'rozpocet_2027_navrh.csv': 'Návrh rozpočtu obce na rok 2027 po řádcích, se schváleným rozpočtem 2026 (úřední deska 30. 11. 2026).',
+    'rozpocet_2027_navrh_ms.csv': 'Návrh rozpočtu mateřské školy na rok 2027: náklady a výnosy, schválený rozpočet a předpoklad čerpání 2026.',
+    'rozpocet_2027_strednedoby_vyhled_2027-2030.csv': 'Návrh střednědobého výhledu rozpočtu obce na roky 2027–2030.',
     'finance_VOJ_2010-2025.csv': 'Vojkovice (okres Frýdek-Místek, sousední obec): hospodaření po letech 2010–2025, stejné sloupce jako u HD.',
     'finance_NOS_2010-2025.csv': 'Nošovice (okres Frýdek-Místek, sousední obec): hospodaření po letech 2010–2025, stejné sloupce jako u HD.',
     'finance_DTO_2010-2025.csv': 'Dolní Tošanovice (okres Frýdek-Místek, sousední obec): hospodaření po letech 2010–2025, stejné sloupce jako u HD.',
@@ -537,7 +540,7 @@ SOURCES = [  # (zdroj, poskytovatel, k čemu slouží, stav dat)
     ('Mapa kriminality', 'Policie ČR', 'Trestné činy a přestupky', '2013–2026 (aktualizace z 26. 9. 2026)'),
     ('Kvalita ovzduší', 'ČHMÚ', 'Prach a benzo(a)pyren v síti 1 × 1 km', 'pětiletý průměr 2020–2024'),
     ('Dokumenty obce', 'Obec Horní Domaslavice',
-     'Usnesení zastupitelstva, rozpočty a rozpočtová opatření, závěrečné účty, zpravodaj Informátor', 'usnesení k 31. 10. 2026'),
+     'Usnesení zastupitelstva, rozpočty a rozpočtová opatření, závěrečné účty, zpravodaj Informátor', 'usnesení k 31. 10. 2026; úřední deska (návrh rozpočtu 2027) k 13. 12. 2026'),
 ]
 
 

@@ -33,7 +33,7 @@
 <details><summary>Obec v číslech</summary><ul>
 <li><a href="hd-obyvatelstvo.html">Obyvatelstvo</a></li>
 <li><a href="hd-prijmy.html">Příjmy ze sdílených daní</a></li>
-<li><a href="hd-rozpocet-2026.html">Rozpočet 2026</a></li>
+<li><a href="hd-rozpocet-2026.html">Rozpočet 2026 a návrh 2027</a></li>
 <li><a href="hd-vydaje.html">Výdaje, investice a opravy</a></li>
 <li><a href="hd-ucty.html">Peníze na účtech</a></li>
 <li><a href="hd-majetek.html">Majetek a účetnictví</a></li>
@@ -1899,6 +1899,126 @@
 </tr>
 </tbody>
 </table>
+<h2 id="rozpocet_2027_navrhcsv">rozpocet_2027_navrh.csv</h2>
+<p>Návrh rozpočtu obce Horní Domaslavice na rok 2027 po řádcích, jak ho obec zveřejnila 30. 11. 2026, se schváleným rozpočtem 2026.</p>
+<ul>
+<li>Odkaz: <a href="data/rozpocet_2027_navrh.csv">data/rozpocet_2027_navrh.csv</a></li>
+<li>Řádků: 79; jeden řádek = jeden řádek návrhu (příjmy podle položky, nedaňové příjmy a výdaje podle paragrafu)</li>
+<li>Zdroj: Návrh rozpočtu pro rok 2027, úřední deska obce (vyvěšeno 30. 11. 2026).</li>
+<li>Pozor: Jde o návrh; schválený rozpočet se může lišit.</li>
+<li>Pozor: Řádek s položkou 4134 je v dokumentu obce označen paragrafem 6330 („převody vlastním fondům“); jde o převod mezi vlastními účty a do příjmů na webu se nepočítá, stejně jako položka 1122 a ve výdajích § 6330 a 6399.</li>
+<li>Pozor: Mateřská škola má ve výdajích § 3111 čtyři řádky (příspěvek zřizovatele, příspěvek na žáka, běžné výdaje, projektová dokumentace).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sloupec</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>strana</code></td>
+<td><code>příjmy</code>, <code>výdaje</code> nebo <code>financování</code> (zapojení peněz z minulých let, úvěr, termínovaný vklad).</td>
+</tr>
+<tr>
+<td><code>paragraf</code></td>
+<td>Paragraf rozpočtové skladby (0000 = daňové příjmy a transfery bez paragrafu).</td>
+</tr>
+<tr>
+<td><code>polozka</code></td>
+<td>Položka rozpočtové skladby; u řádků podle paragrafu prázdná.</td>
+</tr>
+<tr>
+<td><code>text</code></td>
+<td>Text řádku z dokumentu obce.</td>
+</tr>
+<tr>
+<td><code>schvaleno_2026_kc</code></td>
+<td>Schválený rozpočet 2026 podle návrhu. Kč.</td>
+</tr>
+<tr>
+<td><code>navrh_2027_kc</code></td>
+<td>Návrh na rok 2027. Kč.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rozpocet_2027_navrh_mscsv">rozpocet_2027_navrh_ms.csv</h2>
+<p>Návrh rozpočtu Mateřské školy Horní Domaslavice (příspěvková organizace obce) na rok 2027.</p>
+<ul>
+<li>Odkaz: <a href="data/rozpocet_2027_navrh_ms.csv">data/rozpocet_2027_navrh_ms.csv</a></li>
+<li>Řádků: 43; jeden řádek = jedna položka nákladů nebo výnosů, včetně mezisoučtů z dokumentu</li>
+<li>Zdroj: Návrh rozpočtu pro rok 2027 MŠ, úřední deska obce (vyvěšeno 30. 11. 2026).</li>
+<li>Pozor: Mezisoučty jsou převzaté z dokumentu. Řádek „Celkem služby“ neodpovídá součtu položek a „Náklady celkem“ ve sloupci schváleného rozpočtu 2026 je o 1,198 mil. Kč nižší než součet položek.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sloupec</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>strana</code></td>
+<td><code>náklady</code> nebo <code>výnosy</code>.</td>
+</tr>
+<tr>
+<td><code>polozka</code></td>
+<td>Položka nebo mezisoučet podle dokumentu.</td>
+</tr>
+<tr>
+<td><code>schvaleny_2026_kc</code></td>
+<td>Schválený rozpočet MŠ 2026. Kč.</td>
+</tr>
+<tr>
+<td><code>predpoklad_cerpani_2026_kc</code></td>
+<td>Předpoklad čerpání 2026. Kč.</td>
+</tr>
+<tr>
+<td><code>navrh_2027_kc</code></td>
+<td>Návrh na rok 2027. Kč.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rozpocet_2027_strednedoby_vyhled_2027-2030csv">rozpocet_2027_strednedoby_vyhled_2027-2030.csv</h2>
+<p>Návrh střednědobého výhledu rozpočtu obce Horní Domaslavice na roky 2027–2030.</p>
+<ul>
+<li>Odkaz: <a href="data/rozpocet_2027_strednedoby_vyhled_2027-2030.csv">data/rozpocet_2027_strednedoby_vyhled_2027-2030.csv</a></li>
+<li>Řádků: 21; jeden řádek = jeden ukazatel; sloupce jsou roky; řádky s pomlčkou jsou části předchozího součtového řádku</li>
+<li>Zdroj: Návrh střednědobého výhledu 2027–2030, úřední deska obce (vyvěšeno 30. 11. 2026).</li>
+<li>Pozor: Výhled je plán obce, ne skutečnost, a jde o návrh.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Sloupec</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ukazatel</code></td>
+<td>Ukazatel výhledu.</td>
+</tr>
+<tr>
+<td><code>2027_kc</code></td>
+<td>Rok 2027. Kč.</td>
+</tr>
+<tr>
+<td><code>2028_kc</code></td>
+<td>Rok 2028. Kč.</td>
+</tr>
+<tr>
+<td><code>2029_kc</code></td>
+<td>Rok 2029. Kč.</td>
+</tr>
+<tr>
+<td><code>2030_kc</code></td>
+<td>Rok 2030. Kč.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="roztrisenost_sousedecsv">roztrisenost_sousede.csv</h2>
 <p>Ukazatele roztříštěnosti zástavby: jak daleko od sebe a od středu obce jsou domy a kolik tvoří skupin.</p>
 <ul>
@@ -3438,7 +3558,7 @@
 <footer class="site-footer"><div class="inner">
 Neoficiální občanský web. Nejde o stránky obce Horní Domaslavice; oficiální web obce je <a href="https://www.hornidomaslavice.cz/">hornidomaslavice.cz</a>.
 Web je čistě informační: uvádí fakta z veřejných zdrojů a nepublikuje politická stanoviska (<a href="o-webu.html#nestrannost">závazek nestrannosti</a>).
-Data z veřejných zdrojů (ČSÚ, Ministerstvo financí, ČÚZK, volby.cz a další), aktualizováno 8. 12. 2026. Obsah webu je pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>.
+Data z veřejných zdrojů (ČSÚ, Ministerstvo financí, ČÚZK, volby.cz a další), aktualizováno 13. 12. 2026. Obsah webu je pod licencí <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>.
 Našli jste chybu? Použijte tlačítko „Nahlásit chybu“ na konci stránky. · <a href="opravy.html">Opravy</a> · <a href="o-webu.html">O webu a metodika</a>
 </div></footer>
 <script src="static/app.js?v=6a43a9bce9"></script>

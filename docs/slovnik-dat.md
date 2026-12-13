@@ -803,6 +803,60 @@ Rozpočet 2026: výdaje podle účelu – schváleno, upraveno, skutečnost k 30
 | `skutecnost_9_2023_kc` | Skutečnost k 30. 9. 2023. Kč. |
 | `skutecnost_cely_rok_2025_kc` | Skutečnost za celý rok 2025. Kč. |
 
+## rozpocet_2027_navrh.csv
+
+Návrh rozpočtu obce Horní Domaslavice na rok 2027 po řádcích, jak ho obec zveřejnila 30. 11. 2026, se schváleným rozpočtem 2026.
+
+- Odkaz: [data/rozpocet_2027_navrh.csv](https://hd-v-datech.cz/data/rozpocet_2027_navrh.csv)
+- Řádků: 79; jeden řádek = jeden řádek návrhu (příjmy podle položky, nedaňové příjmy a výdaje podle paragrafu)
+- Zdroj: Návrh rozpočtu pro rok 2027, úřední deska obce (vyvěšeno 30. 11. 2026).
+- Pozor: Jde o návrh; schválený rozpočet se může lišit.
+- Pozor: Řádek s položkou 4134 je v dokumentu obce označen paragrafem 6330 („převody vlastním fondům“); jde o převod mezi vlastními účty a do příjmů na webu se nepočítá, stejně jako položka 1122 a ve výdajích § 6330 a 6399.
+- Pozor: Mateřská škola má ve výdajích § 3111 čtyři řádky (příspěvek zřizovatele, příspěvek na žáka, běžné výdaje, projektová dokumentace).
+
+| Sloupec | Význam |
+|---|---|
+| `strana` | `příjmy`, `výdaje` nebo `financování` (zapojení peněz z minulých let, úvěr, termínovaný vklad). |
+| `paragraf` | Paragraf rozpočtové skladby (0000 = daňové příjmy a transfery bez paragrafu). |
+| `polozka` | Položka rozpočtové skladby; u řádků podle paragrafu prázdná. |
+| `text` | Text řádku z dokumentu obce. |
+| `schvaleno_2026_kc` | Schválený rozpočet 2026 podle návrhu. Kč. |
+| `navrh_2027_kc` | Návrh na rok 2027. Kč. |
+
+## rozpocet_2027_navrh_ms.csv
+
+Návrh rozpočtu Mateřské školy Horní Domaslavice (příspěvková organizace obce) na rok 2027.
+
+- Odkaz: [data/rozpocet_2027_navrh_ms.csv](https://hd-v-datech.cz/data/rozpocet_2027_navrh_ms.csv)
+- Řádků: 43; jeden řádek = jedna položka nákladů nebo výnosů, včetně mezisoučtů z dokumentu
+- Zdroj: Návrh rozpočtu pro rok 2027 MŠ, úřední deska obce (vyvěšeno 30. 11. 2026).
+- Pozor: Mezisoučty jsou převzaté z dokumentu. Řádek „Celkem služby“ neodpovídá součtu položek a „Náklady celkem“ ve sloupci schváleného rozpočtu 2026 je o 1,198 mil. Kč nižší než součet položek.
+
+| Sloupec | Význam |
+|---|---|
+| `strana` | `náklady` nebo `výnosy`. |
+| `polozka` | Položka nebo mezisoučet podle dokumentu. |
+| `schvaleny_2026_kc` | Schválený rozpočet MŠ 2026. Kč. |
+| `predpoklad_cerpani_2026_kc` | Předpoklad čerpání 2026. Kč. |
+| `navrh_2027_kc` | Návrh na rok 2027. Kč. |
+
+## rozpocet_2027_strednedoby_vyhled_2027-2030.csv
+
+Návrh střednědobého výhledu rozpočtu obce Horní Domaslavice na roky 2027–2030.
+
+- Odkaz: [data/rozpocet_2027_strednedoby_vyhled_2027-2030.csv](https://hd-v-datech.cz/data/rozpocet_2027_strednedoby_vyhled_2027-2030.csv)
+- Řádků: 21; jeden řádek = jeden ukazatel; sloupce jsou roky; řádky s pomlčkou jsou části předchozího součtového řádku
+- Zdroj: Návrh střednědobého výhledu 2027–2030, úřední deska obce (vyvěšeno 30. 11. 2026).
+- Pozor: Výhled je plán obce, ne skutečnost, a jde o návrh.
+
+| Sloupec | Význam |
+|---|---|
+| `ukazatel` | Ukazatel výhledu. |
+| `2027_kc` | Rok 2027. Kč. |
+| `2028_kc` | Rok 2028. Kč. |
+| `2029_kc` | Rok 2029. Kč. |
+| `2030_kc` | Rok 2030. Kč. |
+
 ## roztrisenost_sousede.csv
 
 Ukazatele roztříštěnosti zástavby: jak daleko od sebe a od středu obce jsou domy a kolik tvoří skupin.

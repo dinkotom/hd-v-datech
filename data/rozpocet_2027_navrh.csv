@@ -1,0 +1,80 @@
+strana,paragraf,polozka,text,schvaleno_2026_kc,navrh_2027_kc
+příjmy,0000,1111,Daň z příjmů fyzických osob ze záv.čin. a fun.pož.,3550000.00,4800000.00
+příjmy,0000,1112,Daň z příjmů fyzických osob ze OSVČ,325500.00,465000.00
+příjmy,0000,1113,Daň z příjmů fyzických osob z kapit. výnosů,735000.00,910000.00
+příjmy,0000,1121,Daň z příjmů právnických osob,5500000.00,6600000.00
+příjmy,0000,1122,Daň z příjmů právnických osob za obec,120000.00,180000.00
+příjmy,0000,1211,Daň z přidané hodnoty,9700000.00,12500000.00
+příjmy,0000,1334,Odvody za odnětí půdy ze zemědělského půdního fond,100000.00,100000.00
+příjmy,0000,1335,Poplatky za odnětí pozemků plnění funkcí lesa,5000.00,5000.00
+příjmy,0000,1345,"Poplatek za provoz, shrom.,.. a odstr. kom. odpadu",700000.00,780000.00
+příjmy,0000,1341,Poplatek ze psů,30000.00,34000.00
+příjmy,0000,1361,Správní poplatky,10000.00,10000.00
+příjmy,0000,1381,Daň z hazardních her s výjimkou dílčí daně z technických her,20000.00,20000.00
+příjmy,0000,1386,příjem z daně z hazadních her s výjimkou technických her a NPI,190000.00,200000.00
+příjmy,0000,1387,příjem z daně z technických her neprováděných prostřednictvím,80000.00,80000.00
+příjmy,0000,1511,Daň z nemovitých věcí,860000.00,900000.00
+příjmy,0000,4111,"Neinvestiční transfery všeob.správa (volby,komp.bonus)",80000.00,30000.00
+příjmy,0000,4112,Neinvestiční transfery pro výkon správy,283600.00,296900.00
+příjmy,0000,4116,Ostatní neinvestiční transféry - MŠ OP J.A.Komenský,0.00,0.00
+příjmy,0000,4213,Investiční přijaté transféry ze státních fondů,0.00,0.00
+příjmy,0000,4216,Ostatní inv. Přijaté transféry za státního rozpočtu,0.00,0.00
+příjmy,3111,,Mateřské školy,100000.00,160000.00
+příjmy,3399,,Ostatní záležitosti kultury,200000.00,200000.00
+příjmy,3612,,Bytové hospodářství,35000.00,35000.00
+příjmy,3613,,Nebytové hospodářství,40002.00,130002.00
+příjmy,3632,,Pohřebnictví,50000.00,50000.00
+příjmy,3639,,Komunální služby a územní rozvoj,15000.00,15000.00
+příjmy,3725,,Využívání a zneškodňování komun.odpadů,280000.00,300000.00
+příjmy,4359,,Ostatní služby a činnosti v oblasti sociální péče,20000.00,22000.00
+příjmy,6171,,Činnost místní správy,105000.00,80000.00
+příjmy,6310,,Obecné příjmy a výdaje z finančních operací - úroky,0.00,0.00
+příjmy,0000,4134,Převody vlastním fondům,4000000.00,4000000.00
+příjmy,6402,,Ostatní přijaté vratky transférů,0.00,0.00
+příjmy,6409,,Ostatní činnosti j.n.,0.00,0.00
+financování,0000,8117,Termínovaný vklad,0.00,0.00
+financování,0000,8114,Úvěr,0.00,0.00
+financování,0000,8115,Financování-zapojení fin.prostředků z min.let,38297000.00,39835000.00
+výdaje,1014,,"Ozdrav.hosp.zvířat,pol.a spec.plod.a svl.vet.péče",20000.00,20000.00
+výdaje,1019,,Ostatní zemědělská a potr.činnost,25000.00,30000.00
+výdaje,1037,,Celospolečenská funkce lesů,15000.00,20000.00
+výdaje,2212,,"Silnice (běžné výdaje, opravy)",3500000.00,3500000.00
+výdaje,2219,,Ostatní záležitosti pozemních komunikací,2000000.00,2000000.00
+výdaje,3111,,Mateřské školy-příspěvek zřizovatele,2100000.00,2460000.00
+výdaje,3111,,Mateřské školy-příspěvek na žáka,60000.00,60000.00
+výdaje,3111,,Mateřské školy-běžné výdaje,250000.00,300000.00
+výdaje,3111,,Mateřské školy - Projektová dokumentace na navýšení kapacity,2000000.00,1300000.00
+výdaje,3314,,Činnosti knihovnické,130000.00,150000.00
+výdaje,3319,,Ostatní záležitosti kultury,65000.00,80000.00
+výdaje,3322,,Zachování a obnova kulturních památek,300000.00,680000.00
+výdaje,3399,,"Ostatní záležitosti kultury,církví a sděl.prostř.",1400000.00,1500000.00
+výdaje,3419,,Ostatní sportovní činnost,40000.00,300000.00
+výdaje,3429,,Ostatní zájmová činnost a rekreace (nové víceúčelové hřiště u OÚ),7500000.00,2000000.00
+výdaje,3612,,Bytové hospodářství,10000.00,10000.00
+výdaje,3613,,Nebytové hospodářství,2500000.00,600000.00
+výdaje,3631,,Veřejné osvětlení,450000.00,500000.00
+výdaje,3632,,Pohřebnictví (běžné náklady),500000.00,100000.00
+výdaje,3635,,Územní plánování (nový územní plán),300000.00,300000.00
+výdaje,3636,,Územní rozvoj (příprava sběrný dvůr),200000.00,100000.00
+výdaje,3639,,Komunální služby a územní rozvoj,24996102.00,37297902.00
+výdaje,3721,,Sběr a svoz nebezpečných odpadů,220000.00,270000.00
+výdaje,3722,,Sběr a svoz komunálních odpadů,1800000.00,2000000.00
+výdaje,3725,,Využívání a zneškodňování komun.odpadů (bio odpad),150000.00,250000.00
+výdaje,3745,,Péče o vzhled obcí a veřejnou zeleň,720000.00,1000000.00
+výdaje,3799,,Ostatní ekologické záležitosti (ČOV),500000.00,500000.00
+výdaje,4359,,Ostatní sociální péče a pomoc ostatním skupinám obyv.,300000.00,350000.00
+výdaje,5213,,Krizová opatření,50000.00,50000.00
+výdaje,5512,,Požární ochrana - dobrovolná část,1950000.00,2500000.00
+výdaje,6112,,Zastupitelstva obcí,2000000.00,2300000.00
+výdaje,6114,,Volby do parlamentu ČR,0.00,0.00
+výdaje,6115,,Volby do zastupitelstev územích samosprávných celků a do senátu ČR,80000.00,0.00
+výdaje,6117,,Volby do parlamentu EU,0.00,0.00
+výdaje,6118,,Volba prezidenta republiky,0.00,0.00
+výdaje,6119,,Volby do krajů,0.00,0.00
+výdaje,6171,,Činnost místní správy,5000000.00,5500000.00
+výdaje,6320,,Pojištění funkčně nespecifikované,150000.00,200000.00
+výdaje,6330,,Převody vlastním rozpočt. Účtům (převody mezi Bú),4000000.00,4000000.00
+výdaje,6399,,Ostatní finanční operace (daň obce),120000.00,180000.00
+výdaje,6402,,Vratky transferů z veř. Rozpočtu (volby),30000.00,30000.00
+výdaje,6409,,Ostatní činnosti jinde nezařazené,0.00,300000.00
+výdaje,8118,,Termínovaný vklad,0.00,0.00

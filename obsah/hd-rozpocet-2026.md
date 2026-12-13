@@ -1,10 +1,10 @@
 ---
-title: "Rozpočet 2026"
-description: "Rozpočet obce Horní Domaslavice na rok 2026: schválený a upravený rozpočet, rozpočtová opatření, čerpání k 30. 9. 2026, rezerva, peníze na účtech a střednědobý výhled."
-updated: "2026-11-02"
+title: "Rozpočet 2026 a návrh rozpočtu 2027"
+description: "Rozpočet obce Horní Domaslavice na rok 2026: schválený a upravený rozpočet, rozpočtová opatření, čerpání k 30. 9. 2026, rezerva a peníze na účtech. Návrh rozpočtu 2027 a střednědobého výhledu 2027–2030."
+updated: "2026-12-13"
 ---
 
-Tato stránka ukazuje, jak obec Horní Domaslavice hospodaří v roce 2026. Porovnává tři čísla: **schválený rozpočet** (co zastupitelstvo schválilo v prosinci 2025), **upravený rozpočet** (po rozpočtových opatřeních během roku) a **skutečnost** (co obec opravdu přijala a zaplatila do 30. 9. 2026). Pro srovnání jsou uvedena stejná období let 2023–2025. Data pocházejí z výkazu FIN 2-12 M, který obec měsíčně odevzdává Ministerstvu financí (Monitor státní pokladny). Na konci je střednědobý výhled na další roky, z něhož vychází příprava rozpočtu 2027. Částky jsou v milionech Kč.
+Tato stránka ukazuje, jak obec Horní Domaslavice hospodaří v roce 2026. Porovnává tři čísla: **schválený rozpočet** (co zastupitelstvo schválilo v prosinci 2025), **upravený rozpočet** (po rozpočtových opatřeních během roku) a **skutečnost** (co obec opravdu přijala a zaplatila do 30. 9. 2026). Pro srovnání jsou uvedena stejná období let 2023–2025. Data pocházejí z výkazu FIN 2-12 M, který obec měsíčně odevzdává Ministerstvu financí (Monitor státní pokladny). Oddíl 8 rozebírá **návrh rozpočtu na rok 2027** a střednědobého výhledu 2027–2030, které zastupitelstvo projedná 21. 12. 2026. Částky jsou v milionech Kč.
 
 Jde o **průběžná data za tři čtvrtletí**. Část plateb přichází až na konci roku: faktury za stavby, doplatky dotací, poslední splátky daní. Nízké čerpání k 30. 9. proto samo o sobě neznamená, že se akce neuskuteční.
 
@@ -150,9 +150,81 @@ Dlouhodobý vývoj daňových příjmů je na stránce [příjmy ze sdílených 
 
 Za tři čtvrtletí roku 2026 vzrostl stav účtu o 2,32 mil. Kč. Ve stejném období předchozích let to bylo víc: +6,69 mil. (2023), +6,17 mil. (2024, počítáno včetně termínovaného vkladu 9 mil. Kč, který se v roce 2024 vrátil na běžný účet) a +6,26 mil. (2025). Ve čtvrtém čtvrtletí převažovaly výdaje ve dvou ze tří let, protože se platí faktury za stavby: stav účtu ve 4. čtvrtletí klesl o 5,87 mil. (2023) a 2,80 mil. (2024), v roce 2025 naopak vzrostl o 1,76 mil. Konečný stav k 31. 12. 2026 proto bude záviset hlavně na doplatku hřiště. Řada stavů ke konci let je na stránce [peníze na účtech](hd-ucty.html).
 
-## 8. Střednědobý výhled a rozpočet 2027
+## 8. Návrh rozpočtu 2027 a střednědobého výhledu 2027–2030
 
-**Platný střednědobý výhled** obce je na roky **2025–2028**. Zastupitelstvo ho schválilo 7. 12. 2023 a obec ho podle oznámení na úřední desce (vyvěšeno 29. 12. 2025) uvádí jako platný. Výhled na roky 2027–2029 schválený na zasedání ZO č. 31 ze dne 18. 6. 2026 se týká jen rozpočtu mateřské školy, ne obce.
+Obec 30. 11. 2026 zveřejnila na úřední desce **návrh rozpočtu na rok 2027**, **návrh střednědobého výhledu na roky 2027–2030** a návrh rozpočtu a výhledu mateřské školy. Zastupitelstvo je má projednat na 2. zasedání **21. 12. 2026** (body 6 a 7 programu; na programu jsou i rozpočtová opatření). Jde o návrhy, schválený rozpočet se od nich může lišit.
+
+| | Schválený rozpočet 2026 | Návrh 2027 | Změna |
+|---|---:|---:|---:|
+| **Příjmy celkem** | 23,01 | **28,72** | +25 % |
+| – daňové příjmy (třída 1 bez položky 1122) | 21,81 | 27,40 | +26 % |
+| – z toho sdílené daně (DPH, daně z příjmů) | 19,81 | 25,28 | +28 % |
+| – nedaňové příjmy | 0,85 | 0,99 | +17 % |
+| – přijaté transfery (bez převodů mezi účty) | 0,36 | 0,33 | −10 % |
+| **Výdaje celkem** | 61,31 | **68,56** | +12 % |
+| – z toho rezerva (§ 3639) | 25,00 | **37,30** | +49 % |
+| **Výdaje bez rezervy** | 36,32 | **31,26** | −14 % |
+| **Zapojení peněz z minulých let** (financování) | 38,30 | 39,84 | +4 % |
+
+Návrh má na obou stranách 72,74 mil. Kč. Stejně jako u rozpočtu 2026 v oddílu 1 jsou z tabulky vyřazeny převody mezi vlastními účty (4,0 mil.) a daň z příjmů, kterou obec platí sama sobě (0,18 mil.).
+
+- **Příjmy:** sdílené daně jsou v návrhu o 5,5 mil. Kč (28 %) vyšší než ve schváleném rozpočtu 2026. Proti tomu, kolik obec v roce 2026 skutečně dostane, je nárůst menší: do 30. 9. 2026 přišlo 16,37 mil. Kč, a pokud to jako v letech 2023–2025 bude 72–74 % ročního objemu, vyjde za celý rok 2026 zhruba 22,1–22,7 mil. Kč a návrh 2027 je o 11–14 % výš (hrubý odhad). Část nárůstu souvisí s tím, že od roku 2026 platí obce ze sdílených daní nepedagogické pracovníky svých škol: v návrhu rozpočtu MŠ je na ně 1,56 mil. Kč (schváleno na rok 2026: 1,20 mil.). Investiční dotace návrh neobsahuje (položky 4213 a 4216 jsou nulové); dotaci kraje na projektovou dokumentaci MŠ (až 2,70 mil. Kč, vyúčtování do 30. 7. 2027) popisuje stránka [Dotace](hd-dotace.html).
+- **Rezerva** na § 3639 má v návrhu 37,30 mil. Kč, tedy 54 % všech výdajů. Je o 12,3 mil. vyšší než ve schváleném rozpočtu 2026 a nejvyšší od roku 2017, kdy se rezerva v rozpočtu objevila (dosud nejvýš 27,56 mil. ve schváleném rozpočtu 2025; podíl na výdajích byl v letech 2023–2025 47–49 %, viz oddíl 5).
+- **Bez rezervy** obec plánuje vydat 31,26 mil. Kč, o 2,54 mil. víc, než plánuje přijmout. Rozdíl pokryjí peníze z minulých let; do rozpočtu jich obec zapojuje 39,84 mil. Kč (stav účtu k 30. 9. 2026 byl 41,82 mil., viz oddíl 7).
+
+**Největší změny výdajů proti schválenému rozpočtu 2026** (mil. Kč, řádky se změnou aspoň 0,2 mil.):
+
+| Paragraf | Schváleno 2026 | Návrh 2027 |
+|---|---:|---:|
+| 3429 Víceúčelové hřiště u Obecního domu | 7,50 | 2,00 |
+| 3613 Nebytové hospodářství (Obecní dům) | 2,50 | 0,60 |
+| 3111 Mateřská škola: projektová dokumentace na navýšení kapacity | 2,00 | 1,30 |
+| 3111 Mateřská škola: příspěvek zřizovatele (provoz a nepedagogičtí pracovníci) | 2,10 | 2,46 |
+| 5512 Hasiči | 1,95 | 2,50 |
+| 6171 Obecní úřad | 5,00 | 5,50 |
+| 6112 Zastupitelstvo | 2,00 | 2,30 |
+| 3745 Veřejná zeleň | 0,72 | 1,00 |
+| 3322 Kulturní památky | 0,30 | 0,68 |
+| 3419 Sport | 0,04 | 0,30 |
+| 3722 Svoz komunálního odpadu | 1,80 | 2,00 |
+| 3632 Hřbitov | 0,50 | 0,10 |
+| 6409 Ostatní činnosti | 0,00 | 0,30 |
+
+Silnice (§ 2212, 3,50 mil.) a ostatní pozemní komunikace (§ 2219, 2,00 mil.) mají stejně jako v roce 2026. Na vodovod a kanalizaci (§ 23xx) nemá návrh vyčleněno nic, na § 3799 „ostatní ekologické záležitosti (ČOV)“ 0,50 mil. jako v roce 2026. Příprava sběrného dvora (§ 3636) má 0,10 mil.
+
+### Střednědobý výhled 2027–2030 (návrh)
+
+| | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|
+| Příjmy | 28,64 | 29,27 | 29,80 | 30,22 |
+| Běžné výdaje | 18,92 | 19,40 | 19,80 | 20,60 |
+| Kapitálové výdaje | 2,90 | 42,50 | 35,00 | 34,00 |
+| – „projektová dokumentace MŠ“ | 1,50 | 30,00 | 30,00 | 20,00 |
+| – nová hasičská zbrojnice (projekt a realizace) | – | – | 2,00 | 14,00 |
+| – výstavba chodníků | 0,60 | 8,00 | 3,00 | – |
+| – zastřešení a zpevnění plochy u Obecního domu | 0,30 | 4,00 | – | – |
+| – investiční transfery obyvatelstvu | 0,50 | 0,50 | – | – |
+| **Výdaje celkem** | 21,82 | 61,90 | 54,80 | 54,60 |
+| **Příjmy − výdaje** | +6,82 | −32,63 | −25,00 | −24,38 |
+
+- Na roky 2027–2030 výhled plánuje **kapitálové výdaje 114,4 mil. Kč**. Největší je řádek „projektová dokumentace MŠ“ s 81,5 mil. Kč, z toho 80 mil. v letech 2028–2030. Zápis ze zasedání ZO č. 30 ze dne 16. 4. 2026 odhadoval přístavbu MŠ při zděném řešení na 23–27 mil. Kč. Co přesně řádek zahrnuje, výhled neuvádí.
+- Za čtyři roky výhled počítá s příjmy 117,9 mil. a výdaji 193,1 mil. Kč, **výdaje tedy převyšují příjmy o 75,2 mil. Kč**. Úvěr výhled neobsahuje (dlouhodobé závazky jsou nulové) a přijaté transfery jsou jen 0,36–0,39 mil. ročně, tedy bez investičních dotací. Do rozpočtu 2027 obec zapojuje 39,84 mil. Kč z minulých let. Jak se zbytek rozdílu pokryje, výhled neuvádí.
+- Příjmy ve výhledu na rok 2027 (28,64 mil.) odpovídají návrhu rozpočtu (28,72 mil.). Výdaje se liší: výhled má na rok 2027 21,82 mil., návrh rozpočtu bez rezervy 31,26 mil. Kč.
+- Proti předchozímu výhledu 2025–2028 (níže) v novém výhledu chybí redimenze vodovodu a „dotační projekty (domov pro seniory, obecní byty, školství)“. Řádek odpadového hospodářství (sběrný dvůr, kompostárna) zůstal, ale ve všech letech s nulou.
+
+### Mateřská škola
+
+Návrh rozpočtu MŠ na rok 2027 má náklady i výnosy 7,67 mil. Kč (předpoklad za rok 2026: 6,85 mil.). Z toho 4,10 mil. jsou platy pedagogů ze státního rozpočtu, 0,90 mil. příspěvek obce na provoz (stejně jako v roce 2026) a 1,56 mil. příspěvek obce na nepedagogické pracovníky. Výhled MŠ na roky 2028–2029 počítá s příspěvkem zřizovatele 2,45 mil. Kč ročně. V tabulce návrhu nesedí některé mezisoučty: řádek „Celkem služby“ je ve všech třech sloupcích jiný než součet položek (například pro rok 2027 uvedeno 0,304 mil., součet položek 0,335 mil.) a ve sloupci schváleného rozpočtu 2026 jsou „Náklady celkem“ 5,882 mil., ačkoli položky dávají 7,080 mil. Kč. Celkové součty návrhu na rok 2027 sedí.
+
+### Připomínky občanů
+
+Návrh rozpočtu uvádí, že připomínky lze uplatnit písemně do 16. 12. 2026 na adresu obecního úřadu, nebo ústně „na zasedání zastupitelstva dne 17. 12. 2026“. Pozvánka zveřejněná 11. 12. 2026 svolává zasedání, na kterém se má rozpočet projednat, na 21. 12. 2026 v 17:30 do Obecního domu. Zákon o rozpočtových pravidlech územních rozpočtů (§ 11 odst. 3 zákona č. 250/2000 Sb.) umožňuje uplatnit připomínky písemně ve lhůtě stanovené při zveřejnění nebo ústně při projednávání návrhu na zasedání zastupitelstva.
+
+Obec je také členem svazku obcí Mikroregion Žermanické a Těrlické přehrady. Jeho návrh rozpočtu na rok 2027 (zveřejněn na úřední desce obce) má výdaje 0,78 mil. Kč, z toho příspěvky členských obcí 0,57 mil. Kč.
+
+### Předchozí střednědobý výhled 2025–2028
+
+Dosud **platný střednědobý výhled** obce je na roky **2025–2028**. Zastupitelstvo ho schválilo 7. 12. 2023 a obec ho podle oznámení na úřední desce (vyvěšeno 29. 12. 2025) uvádí jako platný. Po schválení ho nahradí výhled 2027–2030. Výhled na roky 2027–2029 schválený na zasedání ZO č. 31 ze dne 18. 6. 2026 se týká jen rozpočtu mateřské školy, ne obce.
 
 | | 2025 | 2026 | 2027 | 2028 |
 |---|---:|---:|---:|---:|
@@ -175,8 +247,6 @@ Za tři čtvrtletí roku 2026 vzrostl stav účtu o 2,32 mil. Kč. Ve stejném o
 - Ve výhledu chybí akce, o kterých zastupitelstvo jednalo v roce 2026. Patří k nim **přístavba mateřské školy**, kterou zápis ze zasedání ZO č. 30 ze dne 16. 4. 2026 odhaduje při zděném řešení na 23–27 mil. Kč, a žádost o dotaci na zateplení a fotovoltaiku MŠ podaná v září 2026 (zápis ze zasedání ZO č. 34 ze dne 6. 10. 2026). Jestli se kryjí s položkou „dotační projekty – školství“ (30 mil. v roce 2028), z výhledu nelze poznat.
 - Výhled uvádí „finanční prostředky na BÚ k 31. 12. 2024“ ve výši 24 mil. Kč. Skutečnost byla 31,48 mil.
 
-**Rozpočet 2027:** návrh rozpočtu ani nový střednědobý výhled obce **nebyly k 31. 10. 2026 zveřejněny** na úřední desce ani v sekci Rozpočet obce na webu obce. Zákon o rozpočtových pravidlech územních rozpočtů (č. 250/2000 Sb.) vyžaduje zveřejnit návrh rozpočtu nejméně 15 dnů před jeho projednáním v zastupitelstvu. Střednědobý výhled se podle něj sestavuje zpravidla na 2 až 5 let následujících po roce, na který se sestavuje rozpočet. Platný výhled končí rokem 2028. Pokud zastupitelstvo rozpočet do 31. 12. neschválí, hospodaří obec podle pravidel rozpočtového provizoria. Ustavující zasedání nově zvoleného zastupitelstva je svoláno na 5. 11. 2026 a rozpočet 2027 na jeho programu není.
-
 ## Pozor
 
 - **Průběžná data.** Výkaz k 30. 9. 2026 zachycuje jen tři čtvrtletí. Ve čtvrtém čtvrtletí obec v minulých letech zaplatila 32–57 % ročních výdajů bez rezervy. Čerpání k září proto nelze přímo převést na celý rok.
@@ -185,12 +255,13 @@ Za tři čtvrtletí roku 2026 vzrostl stav účtu o 2,32 mil. Kč. Ve stejném o
 - **Rozpočtová opatření.** Upravený rozpočet ve výkazu k 30. 9. odpovídá zveřejněným opatřením č. 1–8. Opatření provedená po 30. 9. 2026 ani opatření č. 9 v datech nejsou.
 - Rozdělení výdajů do skupin je zjednodušení. Jeden paragraf může zahrnovat více akcí, například § 3111 projekt přístavby i klimatizaci MŠ, a výkaz neuvádí, ke které akci platba patří.
 - Odhad ročních příjmů 2026 a doplatku hřiště je pouze orientační.
+- **Rozpočet 2027 a výhled 2027–2030 jsou návrhy** zveřejněné 30. 11. 2026. Zastupitelstvo je může při schválení změnit.
 
 ## Metodika a zdroje
 
 - **Plnění rozpočtu:** Ministerstvo financí, Monitor státní pokladny, výkaz FIN 2-12 M obce IČO 00536008. Pro rok 2026 je použit výkaz k 30. 9. 2026 (extrakt `FinM2026/2026_09_Data_CSUIS_FINM2026.zip`, zveřejněný 21. 10. 2026), pro srovnání výkazy k 30. 9. 2023, 2024 a 2025 a k 31. 12. 2023–2025 (https://monitor.statnipokladna.gov.cz/data/extrakty/csv/).
 - **Výdaje** jsou třídy 5 a 6 s paragrafem různým od 0000, bez paragrafů 6330 (převody mezi vlastními účty) a 6399 (daň z příjmů za obec). **Příjmy** jsou třídy 1–4 bez položky 4134 (převody z vlastních fondů) a bez položky 1122 (daň z příjmů za obec, protějšek § 6399); **daňové příjmy** jsou třída 1 bez položky 1122. **Investice** jsou třída 6, **opravy** položka 5171, **rezerva** § 3639 / položka 5169 a § 6409 / položka 5901.
 - **Stav účtů:** rozvaha obce k 31. 3. a 30. 6. 2026 a k 30. 9. 2023–2025 (Monitor státní pokladny, účet 231 a 244) a část II výkazu FIN 2-12 M k 30. 9. 2026.
-- **Dokumenty obce:** schválený rozpočet pro rok 2026 (schválen 11. 12. 2025), rozpočtová opatření č. 1–8/2026, střednědobý výhled rozpočtu 2025–2028 (schválen 7. 12. 2023), zápisy ze zasedání ZO č. 19 ze dne 10. 12. 2024, č. 25 ze dne 18. 11. 2025, č. 26 ze dne 11. 12. 2025 a č. 27–34 z roku 2026, zprávy finančního výboru ze dne 3. 11. 2025 a 7. 4. 2026. Web obce, sekce Rozpočet obce a Úřední deska, stav k 31. 10. 2026.
-- Data ke stažení (CSV): `rozpocet_2026_srovnani_k_30_9.csv`, `rozpocet_2026_vydaje_podle_ucelu.csv`, `rozpocet_2026_investice_opravy.csv`, `rozpocet_2026_odhad_prijmu.csv`, `rozpocet_2026_rozpoctova_opatreni.csv`, `rozpocet_2026_stav_uctu.csv`, `rozpocet_2026_strednedoby_vyhled.csv`.
-- Čísla jsou zaokrouhlená na desetitisíce Kč, součty se proto mohou lišit o 0,01. Zpracováno 31. 10. 2026, 2. 11. 2026 vyřazena z příjmů položka 1122.
+- **Dokumenty obce:** schválený rozpočet pro rok 2026 (schválen 11. 12. 2025), rozpočtová opatření č. 1–8/2026, střednědobý výhled rozpočtu 2025–2028 (schválen 7. 12. 2023), návrh rozpočtu pro rok 2027 a návrh střednědobého výhledu 2027–2030 obce, návrh rozpočtu MŠ na rok 2027 a návrh výhledu MŠ na roky 2028–2029, návrh rozpočtu svazku obcí Mikroregion Žermanické a Těrlické přehrady na rok 2027 (vše vyvěšeno 30. 11. 2026), program 2. zasedání ZO dne 21. 12. 2026 (vyvěšeno 11. 12. 2026), zápisy ze zasedání ZO č. 19 ze dne 10. 12. 2024, č. 25 ze dne 18. 11. 2025, č. 26 ze dne 11. 12. 2025 a č. 27–34 z roku 2026, zprávy finančního výboru ze dne 3. 11. 2025 a 7. 4. 2026. Web obce, sekce Rozpočet obce a Úřední deska, stav k 13. 12. 2026.
+- Data ke stažení (CSV): `rozpocet_2026_srovnani_k_30_9.csv`, `rozpocet_2026_vydaje_podle_ucelu.csv`, `rozpocet_2026_investice_opravy.csv`, `rozpocet_2026_odhad_prijmu.csv`, `rozpocet_2026_rozpoctova_opatreni.csv`, `rozpocet_2026_stav_uctu.csv`, `rozpocet_2026_strednedoby_vyhled.csv`, `rozpocet_2027_navrh.csv`, `rozpocet_2027_navrh_ms.csv`, `rozpocet_2027_strednedoby_vyhled_2027-2030.csv`.
+- Čísla jsou zaokrouhlená na desetitisíce Kč, součty se proto mohou lišit o 0,01. Zpracováno 31. 10. 2026, 2. 11. 2026 vyřazena z příjmů položka 1122, 13. 12. 2026 doplněn návrh rozpočtu 2027.

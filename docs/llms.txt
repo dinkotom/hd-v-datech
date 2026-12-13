@@ -2,7 +2,7 @@
 
 > Neoficiální občanský přehled veřejných dat o obci Horní Domaslavice (okres Frýdek-Místek) a srovnání se sousedními obcemi Pazderna, Dolní Domaslavice, Lučina, Vojkovice, Nošovice a Dolní Tošanovice a s podobnými obcemi jinde v ČR: obyvatelstvo, rozpočet a hospodaření 2010–2026, investice, dotace, majetek, zakázky, usnesení zastupitelstva, výstavba, pozemky a občanská vybavenost. Zdroje: Ministerstvo financí (Monitor státní pokladny), ČSÚ, ČÚZK, volby.cz, registr smluv, dokumenty obce.
 
-Autor: Tomáš Dinkov. Aktualizováno 8. 12. 2026. Chyby lze hlásit na https://github.com/dinkotom/hd-v-datech/issues.
+Autor: Tomáš Dinkov. Aktualizováno 13. 12. 2026. Chyby lze hlásit na https://github.com/dinkotom/hd-v-datech/issues.
 
 ## Jak data číst a citovat
 
@@ -21,7 +21,7 @@ Autor: Tomáš Dinkov. Aktualizováno 8. 12. 2026. Chyby lze hlásit na https://
 
 - [Obyvatelstvo](https://hd-v-datech.cz/hd-obyvatelstvo.md): Jak se v letech 2000–2025 měnil počet a složení obyvatel Horních Domaslavic a co o obci říká sčítání 2021.
 - [Příjmy ze sdílených daní](https://hd-v-datech.cz/hd-prijmy.md): Kolik obec Horní Domaslavice dostává ze sdílených daní (RUD) a z daně z nemovitostí, 2014–2025.
-- [Rozpočet 2026](https://hd-v-datech.cz/hd-rozpocet-2026.md): Rozpočet obce Horní Domaslavice na rok 2026: schválený a upravený rozpočet, rozpočtová opatření, čerpání k 30. 9. 2026, rezerva, peníze na účtech a střednědobý výhled.
+- [Rozpočet 2026 a návrh 2027](https://hd-v-datech.cz/hd-rozpocet-2026.md): Rozpočet obce Horní Domaslavice na rok 2026: schválený a upravený rozpočet, rozpočtová opatření, čerpání k 30. 9. 2026, rezerva a peníze na účtech. Návrh rozpočtu 2027 a střednědobého výhledu 2027–2030.
 - [Výdaje, investice a opravy](https://hd-v-datech.cz/hd-vydaje.md): Za co obec Horní Domaslavice v letech 2010–2025 utrácela: výdaje podle účelu a druhu, investice, opravy a rozpočtová rezerva.
 - [Peníze na účtech](https://hd-v-datech.cz/hd-ucty.md): Kolik peněz měla obec Horní Domaslavice na bankovních účtech na konci každého roku 2013–2025 a jak úspory rostly.
 - [Majetek a účetnictví](https://hd-v-datech.cz/hd-majetek.md): Co obec Horní Domaslavice vlastní, jaké má náklady, výnosy, pohledávky a závazky a jak hospodaří mateřská škola, 2010–2025.
@@ -112,6 +112,9 @@ Autor: Tomáš Dinkov. Aktualizováno 8. 12. 2026. Chyby lze hlásit na https://
 - [rozpocet_2026_stav_uctu.csv](https://hd-v-datech.cz/data/rozpocet_2026_stav_uctu.csv): Peníze na účtech obce Horní Domaslavice po čtvrtletích 2023–2026.
 - [rozpocet_2026_strednedoby_vyhled.csv](https://hd-v-datech.cz/data/rozpocet_2026_strednedoby_vyhled.csv): Střednědobý výhled rozpočtu obce Horní Domaslavice na roky 2025–2028.
 - [rozpocet_2026_vydaje_podle_ucelu.csv](https://hd-v-datech.cz/data/rozpocet_2026_vydaje_podle_ucelu.csv): Rozpočet 2026: výdaje podle účelu – schváleno, upraveno, skutečnost k 30. 9. a srovnání s minulými lety.
+- [rozpocet_2027_navrh.csv](https://hd-v-datech.cz/data/rozpocet_2027_navrh.csv): Návrh rozpočtu obce Horní Domaslavice na rok 2027 po řádcích, jak ho obec zveřejnila 30. 11. 2026, se schváleným rozpočtem 2026.
+- [rozpocet_2027_navrh_ms.csv](https://hd-v-datech.cz/data/rozpocet_2027_navrh_ms.csv): Návrh rozpočtu Mateřské školy Horní Domaslavice (příspěvková organizace obce) na rok 2027.
+- [rozpocet_2027_strednedoby_vyhled_2027-2030.csv](https://hd-v-datech.cz/data/rozpocet_2027_strednedoby_vyhled_2027-2030.csv): Návrh střednědobého výhledu rozpočtu obce Horní Domaslavice na roky 2027–2030.
 - [roztrisenost_sousede.csv](https://hd-v-datech.cz/data/roztrisenost_sousede.csv): Ukazatele roztříštěnosti zástavby: jak daleko od sebe a od středu obce jsou domy a kolik tvoří skupin.
 - [skolstvi_socialni_exekuce_2026-10.csv](https://hd-v-datech.cz/data/skolstvi_socialni_exekuce_2026-10.csv): Osoby v exekuci podle Exekutorské komory: HD, sousední obce (Pazderna, Dolní Domaslavice, Lučina, Vojkovice, Nošovice, Dolní Tošanovice) a podobné obce (Písková Lhota, Rebešovice, Závišice), jejich okresy, kraje a ČR.
 - [skolstvi_socialni_kriminalita_2013-2026.csv](https://hd-v-datech.cz/data/skolstvi_socialni_kriminalita_2013-2026.csv): Trestné činy, přestupky a dopravní nehody podle mapy kriminality Policie ČR: HD, sousední obce (Pazderna, Dolní Domaslavice, Lučina, Vojkovice, Nošovice, Dolní Tošanovice) a podobné obce (Písková Lhota, Rebešovice, Závišice).
